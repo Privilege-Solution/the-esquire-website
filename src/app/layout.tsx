@@ -46,10 +46,10 @@ const baskervville = localFont({
 });
 
 export const metadata: Metadata = {
-  title: { default: "The Esquire — Phuket Property Management & Household Services", template: "%s | The Esquire" },
-  description: "Cleaning, technicians and living assistance for Phuket homes and rentals — booked in two taps, confirmed within the hour.",
+  title: { default: "The Esquire - The Ease of Living", template: "%s | The Esquire" },
+  description: "The Esquire offers professional property management and a one stop service solution. With our expertise and highly qualified team, we are confident in our ability to enhance your quality of life to the highest standards.",
   openGraph: {
-    siteName: "The Esquire",
+    siteName: "The Esquire - The Ease of Living",
     locale: "en_US",
   },
 };
@@ -60,6 +60,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       lang="en"
       className={`${jost.variable} ${baskervville.variable} ${ibmPlexSansThai.variable} ${notoSerifThai.variable}`}
     >
+      <head>
+        <link rel="icon" href="/favicon.png" />
+      </head>
       <body>
         <BookingProvider>
           <Header />

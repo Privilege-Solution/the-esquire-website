@@ -4,32 +4,6 @@ Marketing site for The Esquire Phuket, built with Next.js 15 App Router and the 
 
 ---
 
-## ⚠️ IMPORTANT: After unzipping
-
-### 1. Rename the dynamic route folder
-The file system cannot store `[` `]` in folder names, so the service detail route was saved as:
-
-  src/app/services/-slug-/
-
-You MUST rename it to:
-
-  src/app/services/[slug]/
-
-Do this before running `npm install` or `npm run dev`.
-
-### 2. Copy font files
-From the design system `fonts/` folder → `public/fonts/`:
-- `Baskervville-VariableFont_wght.ttf`
-- `Baskervville-Italic-VariableFont_wght.ttf`
-
-### 3. Copy logo files
-From the design system `assets/logo/` → `public/logo/`:
-- `esquire-logo-teal.png`
-- `esquire-logo-white.png`
-- `esquire-logo-ink.png`
-
----
-
 ## Setup
 
 ```bash

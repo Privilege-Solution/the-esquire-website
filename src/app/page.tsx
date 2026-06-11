@@ -10,7 +10,9 @@ import { services, testimonials, interiorImage } from "@/lib/data";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
-  title: "The Esquire — Your home, quietly looked after",
+  title: "The Esquire - The Ease of Living",
+  keywords: "The Esquire, The Ease of Living, Rental Service, Cleaning Service, Technician Service, Living Assistance Service",
+  description: "The Esquire offers professional property management and a one stop service solution. With our expertise and highly qualified team, we are confident in our ability to enhance your quality of life to the highest standards.",
 };
 
 export default function HomePage() {
