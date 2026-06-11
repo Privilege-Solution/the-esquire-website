@@ -1,0 +1,1029 @@
+/*!*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[2].use[1]!./node_modules/next/dist/build/webpack/loaders/next-font-loader/index.js??ruleSet[1].rules[14].oneOf[2].use[2]!./node_modules/next/font/google/target.css?{"path":"src/app/layout.tsx","import":"Jost","arguments":[{"subsets":["latin"],"weight":["300","400","500","600","700"],"variable":"--font-jost","display":"swap"}],"variableName":"jost"} ***!
+  \*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/* cyrillic */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(/_next/static/media/b8c37bb59076c047-s.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(/_next/static/media/5bbac197f803cc34-s.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(/_next/static/media/9dd75fadc5b3df29-s.p.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/_next/static/media/b8c37bb59076c047-s.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/_next/static/media/5bbac197f803cc34-s.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/_next/static/media/9dd75fadc5b3df29-s.p.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/_next/static/media/b8c37bb59076c047-s.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/_next/static/media/5bbac197f803cc34-s.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/_next/static/media/9dd75fadc5b3df29-s.p.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/_next/static/media/b8c37bb59076c047-s.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/_next/static/media/5bbac197f803cc34-s.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/_next/static/media/9dd75fadc5b3df29-s.p.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/_next/static/media/b8c37bb59076c047-s.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/_next/static/media/5bbac197f803cc34-s.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/_next/static/media/9dd75fadc5b3df29-s.p.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}@font-face {font-family: 'Jost Fallback';src: local("Arial");ascent-override: 111.45%;descent-override: 39.06%;line-gap-override: 0.00%;size-adjust: 96.01%
+}.__className_3a3c2d {font-family: 'Jost', 'Jost Fallback';font-style: normal
+}.__variable_3a3c2d {--font-jost: 'Jost', 'Jost Fallback'
+}
+
+/*!**************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[2].use[1]!./node_modules/next/dist/build/webpack/loaders/next-font-loader/index.js??ruleSet[1].rules[14].oneOf[2].use[2]!./node_modules/next/font/google/target.css?{"path":"src/app/layout.tsx","import":"IBM_Plex_Sans_Thai","arguments":[{"subsets":["thai"],"weight":["300","400","500","600","700"],"variable":"--font-ibm-plex-thai","display":"swap"}],"variableName":"ibmPlexSansThai"} ***!
+  \**************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Thai';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(/_next/static/media/699bd79bf2b43bab-s.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* thai */
+@font-face {
+  font-family: 'IBM Plex Sans Thai';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(/_next/static/media/672d4d9b9d8d459a-s.p.woff2) format('woff2');
+  unicode-range: U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Thai';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(/_next/static/media/b129d5638b5694d2-s.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Sans Thai';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(/_next/static/media/b88b793517a9d83f-s.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Thai';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/_next/static/media/db9bfcd87f1d73a3-s.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* thai */
+@font-face {
+  font-family: 'IBM Plex Sans Thai';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/_next/static/media/4e2312c98e240c05-s.p.woff2) format('woff2');
+  unicode-range: U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Thai';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/_next/static/media/feed52454563c595-s.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Sans Thai';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/_next/static/media/f83e5507ec3854fa-s.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Thai';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/_next/static/media/8934311971e59087-s.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* thai */
+@font-face {
+  font-family: 'IBM Plex Sans Thai';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/_next/static/media/bfdf244a9384e8b2-s.p.woff2) format('woff2');
+  unicode-range: U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Thai';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/_next/static/media/b10e9fa1144bb4fb-s.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Sans Thai';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/_next/static/media/d13ab8ed065835e4-s.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Thai';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/_next/static/media/d8c0f620f258dcc1-s.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* thai */
+@font-face {
+  font-family: 'IBM Plex Sans Thai';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/_next/static/media/5fcb63deed33aab6-s.p.woff2) format('woff2');
+  unicode-range: U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Thai';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/_next/static/media/e595057e1ab84c19-s.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Sans Thai';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/_next/static/media/861fabf8a4ffc042-s.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Thai';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/_next/static/media/2b32cc5cb75c7a84-s.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* thai */
+@font-face {
+  font-family: 'IBM Plex Sans Thai';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/_next/static/media/0d4277ce62acaedf-s.p.woff2) format('woff2');
+  unicode-range: U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Thai';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/_next/static/media/942c4903ae74b0f3-s.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Sans Thai';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/_next/static/media/66c5464579bf95d1-s.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}@font-face {font-family: 'IBM Plex Sans Thai Fallback';src: local("Arial");ascent-override: 110.31%;descent-override: 52.78%;line-gap-override: 0.00%;size-adjust: 101.17%
+}.__className_c8dbb0 {font-family: 'IBM Plex Sans Thai', 'IBM Plex Sans Thai Fallback';font-style: normal
+}.__variable_c8dbb0 {--font-ibm-plex-thai: 'IBM Plex Sans Thai', 'IBM Plex Sans Thai Fallback'
+}
+
+/*!*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[2].use[1]!./node_modules/next/dist/build/webpack/loaders/next-font-loader/index.js??ruleSet[1].rules[14].oneOf[2].use[2]!./node_modules/next/font/google/target.css?{"path":"src/app/layout.tsx","import":"Noto_Serif_Thai","arguments":[{"subsets":["thai"],"weight":["400","500","600","700"],"variable":"--font-noto-serif-thai","display":"swap"}],"variableName":"notoSerifThai"} ***!
+  \*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/* thai */
+@font-face {
+  font-family: 'Noto Serif Thai';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/_next/static/media/faa5e7410e7c1c5d-s.p.woff2) format('woff2');
+  unicode-range: U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Noto Serif Thai';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/_next/static/media/d03b8322b85448d6-s.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Noto Serif Thai';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/_next/static/media/ecf09cfa83061be6-s.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* thai */
+@font-face {
+  font-family: 'Noto Serif Thai';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/_next/static/media/faa5e7410e7c1c5d-s.p.woff2) format('woff2');
+  unicode-range: U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Noto Serif Thai';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/_next/static/media/d03b8322b85448d6-s.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Noto Serif Thai';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/_next/static/media/ecf09cfa83061be6-s.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* thai */
+@font-face {
+  font-family: 'Noto Serif Thai';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/_next/static/media/faa5e7410e7c1c5d-s.p.woff2) format('woff2');
+  unicode-range: U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Noto Serif Thai';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/_next/static/media/d03b8322b85448d6-s.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Noto Serif Thai';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/_next/static/media/ecf09cfa83061be6-s.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* thai */
+@font-face {
+  font-family: 'Noto Serif Thai';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/_next/static/media/faa5e7410e7c1c5d-s.p.woff2) format('woff2');
+  unicode-range: U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Noto Serif Thai';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/_next/static/media/d03b8322b85448d6-s.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Noto Serif Thai';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/_next/static/media/ecf09cfa83061be6-s.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}@font-face {font-family: 'Noto Serif Thai Fallback';src: local("Times New Roman");ascent-override: 89.86%;descent-override: 45.10%;line-gap-override: 0.00%;size-adjust: 118.40%
+}.__className_517b43 {font-family: 'Noto Serif Thai', 'Noto Serif Thai Fallback';font-style: normal
+}.__variable_517b43 {--font-noto-serif-thai: 'Noto Serif Thai', 'Noto Serif Thai Fallback'
+}
+
+/*!****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[3].use[1]!./node_modules/next/dist/build/webpack/loaders/next-font-loader/index.js??ruleSet[1].rules[14].oneOf[3].use[2]!./node_modules/next/font/local/target.css?{"path":"src/app/layout.tsx","import":"","arguments":[{"src":[{"path":"../../public/fonts/Baskervville-VariableFont_wght.ttf","weight":"400 700","style":"normal"},{"path":"../../public/fonts/Baskervville-Italic-VariableFont_wght.ttf","weight":"400 700","style":"italic"}],"variable":"--font-baskervville","display":"swap"}],"variableName":"baskervville"} ***!
+  \****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+@font-face {
+font-family: 'baskervville';
+src: url(/_next/static/media/12f0a0cb6e9bfcec-s.p.ttf) format('truetype');
+font-display: swap;
+font-weight: 400 700;
+font-style: normal;
+}
+
+@font-face {
+font-family: 'baskervville';
+src: url(/_next/static/media/c76f235570481cac-s.p.ttf) format('truetype');
+font-display: swap;
+font-weight: 400 700;
+font-style: italic;
+}@font-face {font-family: 'baskervville Fallback';src: local("Arial");ascent-override: 100.31%;descent-override: 29.65%;line-gap-override: 0.00%;size-adjust: 99.49%
+}.__className_bf8953 {font-family: 'baskervville', 'baskervville Fallback'
+}.__variable_bf8953 {--font-baskervville: 'baskervville', 'baskervville Fallback'
+}
+
+/*!*********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[3]!./src/components/core/Button.module.css ***!
+  \*********************************************************************************************************************************************************************************************************************************************************************************/
+.Button_btn__BGgiK {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-sans);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+  line-height: 1;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background var(--dur-base) var(--ease-standard),
+              color var(--dur-base) var(--ease-standard),
+              border-color var(--dur-base) var(--ease-standard),
+              box-shadow var(--dur-base) var(--ease-standard),
+              transform var(--dur-fast) var(--ease-standard);
+}
+.Button_btn__BGgiK:active { transform: translateY(1px); }
+.Button_btn__BGgiK:disabled { opacity: 0.5; cursor: not-allowed; }
+.Button_fullWidth__hefU5 { width: 100%; }
+
+.Button_sm__x3st8 { padding: 9px 18px; font-size: 11px; gap: 8px; }
+.Button_md__VMcUW { padding: 13px 26px; font-size: 12px; gap: 10px; }
+.Button_lg__FBm5J { padding: 17px 34px; font-size: 13px; gap: 12px; }
+
+.Button_primary__HqCQK { background: var(--color-primary); color: var(--color-on-primary); border-color: var(--color-primary); box-shadow: var(--shadow-sm); }
+.Button_primary__HqCQK:hover:not(:disabled) { background: var(--color-primary-hover); box-shadow: var(--shadow-md); }
+
+.Button_secondary__gm0k4 { background: transparent; color: var(--color-primary); border-color: var(--border-default); }
+.Button_secondary__gm0k4:hover:not(:disabled) { background: var(--color-primary-soft); border-color: var(--color-primary); }
+
+.Button_ghost__8GWVZ { background: transparent; color: var(--text-strong); border-color: transparent; }
+.Button_ghost__8GWVZ:hover:not(:disabled) { background: var(--surface-muted); }
+
+.Button_link__DApeA { background: transparent; color: var(--text-link); border-color: transparent; letter-spacing: var(--tracking-wide); padding-inline: 0; }
+.Button_link__DApeA:hover:not(:disabled) { color: var(--color-primary-hover); }
+
+/*!******************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[3]!./src/components/core/Tag.module.css ***!
+  \******************************************************************************************************************************************************************************************************************************************************************************/
+.Tag_tag__05L3t {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-wide);
+  line-height: 1;
+  cursor: pointer;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-default);
+  background: transparent;
+  color: var(--text-body);
+  transition: all var(--dur-base) var(--ease-standard);
+}
+.Tag_tag__05L3t:hover { background: var(--surface-tint); border-color: var(--teal-300); }
+.Tag_selected__p55VF { background: var(--color-primary); color: var(--color-on-primary); border-color: var(--color-primary); }
+.Tag_selected__p55VF:hover { background: var(--color-primary-hover); border-color: var(--color-primary-hover); }
+
+/*!*********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[3]!./src/components/forms/Input.module.css ***!
+  \*********************************************************************************************************************************************************************************************************************************************************************************/
+.Input_wrap__IGOmF { display: flex; flex-direction: column; gap: 7px; width: 100%; }
+.Input_label__VJgdz {
+  font-family: var(--font-sans); font-size: 11px; font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-wide); text-transform: uppercase; color: var(--text-muted);
+}
+.Input_required__5cAOE { color: var(--danger-600); margin-left: 3px; }
+.Input_input__x9gBJ {
+  font-family: var(--font-sans); font-size: 15px; color: var(--text-strong);
+  background: var(--white); padding: 13px 15px;
+  border: 1px solid var(--border-default); border-radius: var(--radius-sm);
+  outline: none; width: 100%;
+  transition: border-color var(--dur-base) var(--ease-standard),
+              box-shadow var(--dur-base) var(--ease-standard);
+}
+.Input_input__x9gBJ:focus { border-color: var(--color-primary); box-shadow: var(--shadow-focus); }
+.Input_error__k4oDR .Input_input__x9gBJ { border-color: var(--danger-600); }
+.Input_hint__6JLh_ { font-family: var(--font-sans); font-size: 12px; color: var(--text-subtle); }
+.Input_errorMsg__PKgV2 { font-family: var(--font-sans); font-size: 12px; color: var(--danger-600); }
+
+/*!************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[3]!./src/components/forms/Textarea.module.css ***!
+  \************************************************************************************************************************************************************************************************************************************************************************************/
+.Textarea_wrap__JOuJ6 { display: flex; flex-direction: column; gap: 7px; width: 100%; }
+.Textarea_label__J3X6m {
+  font-family: var(--font-sans); font-size: 11px; font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-wide); text-transform: uppercase; color: var(--text-muted);
+}
+.Textarea_required__6192_ { color: var(--danger-600); margin-left: 3px; }
+.Textarea_textarea__b8uAx {
+  font-family: var(--font-sans); font-size: 15px; color: var(--text-strong);
+  background: var(--white); padding: 13px 15px; resize: vertical;
+  border: 1px solid var(--border-default); border-radius: var(--radius-sm);
+  outline: none; width: 100%;
+  transition: border-color var(--dur-base) var(--ease-standard),
+              box-shadow var(--dur-base) var(--ease-standard);
+}
+.Textarea_textarea__b8uAx:focus { border-color: var(--color-primary); box-shadow: var(--shadow-focus); }
+.Textarea_hint__yv9nK { font-family: var(--font-sans); font-size: 12px; color: var(--text-subtle); }
+.Textarea_errorMsg__JfUns { font-family: var(--font-sans); font-size: 12px; color: var(--danger-600); }
+
+/*!******************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[3]!./src/components/booking/BookingModal.module.css ***!
+  \******************************************************************************************************************************************************************************************************************************************************************************************/
+.BookingModal_overlay__11PKG {
+  position: fixed; inset: 0; z-index: 200;
+  background: rgba(10,31,38,0.55);
+  -webkit-backdrop-filter: var(--blur-overlay);
+          backdrop-filter: var(--blur-overlay);
+  display: flex; align-items: center; justify-content: center;
+  padding: var(--space-5);
+  animation: BookingModal_fadeIn__j3gEs var(--dur-base) var(--ease-standard);
+}
+@keyframes BookingModal_fadeIn__j3gEs { from { opacity: 0 } to { opacity: 1 } }
+.BookingModal_panel__2cxVT {
+  background: var(--white); border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xl); width: 100%; max-width: 620px;
+  max-height: 90vh; overflow-y: auto;
+  animation: BookingModal_slideUp__z3Lv6 var(--dur-base) var(--ease-emphasis);
+}
+@keyframes BookingModal_slideUp__z3Lv6 { from { transform: translateY(24px); opacity: 0 } to { transform: translateY(0); opacity: 1 } }
+.BookingModal_head__HnhIg {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 24px 28px 0;
+}
+.BookingModal_headTitle__xjpEI { font-family: var(--font-serif); font-size: 22px; font-weight: 400; color: var(--text-strong); margin: 0; }
+.BookingModal_closeBtn__bHGFX {
+  background: none; border: none; cursor: pointer;
+  color: var(--text-muted); padding: 4px; display: inline-flex;
+  border-radius: var(--radius-sm); transition: color var(--dur-fast) var(--ease-standard);
+}
+.BookingModal_closeBtn__bHGFX:hover { color: var(--text-strong); }
+.BookingModal_progress__vSmUQ { display: flex; gap: 6px; padding: 16px 28px 0; }
+.BookingModal_dot__u8wOG {
+  height: 3px; flex: 1 1; border-radius: 999px;
+  background: var(--grey-200);
+  transition: background var(--dur-base) var(--ease-standard);
+}
+.BookingModal_dotActive__7tpnI { background: var(--color-primary); }
+.BookingModal_body__e63Nu { padding: 24px 28px 28px; }
+.BookingModal_stepTitle__YBn0t { font-family: var(--font-serif); font-size: 18px; font-weight: 400; color: var(--text-strong); margin: 0 0 16px; }
+
+/* Step 1 service grid */
+.BookingModal_cats__HeVeo { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+.BookingModal_serviceGrid__OuVhQ { display: grid; grid-template-columns: 1fr 1fr; grid-gap: 12px; gap: 12px; max-height: 340px; overflow-y: auto; }
+.BookingModal_serviceItem__f328r {
+  display: flex; flex-direction: column; gap: 4px;
+  padding: 14px 16px; border-radius: var(--radius-md);
+  border: 1.5px solid var(--border-subtle); cursor: pointer;
+  transition: border-color var(--dur-base) var(--ease-standard),
+              background var(--dur-base) var(--ease-standard);
+  background: none;
+  text-align: left;
+}
+.BookingModal_serviceItem__f328r:hover { border-color: var(--teal-300); background: var(--surface-tint); }
+.BookingModal_serviceItemActive__nhtHQ { border-color: var(--color-primary); background: var(--teal-50); }
+.BookingModal_serviceItemName__ulGfS { font-family: var(--font-sans); font-size: 14px; font-weight: 500; color: var(--text-strong); }
+.BookingModal_serviceItemPrice__TKuPl { font-family: var(--font-serif); font-size: 13px; color: var(--color-primary); }
+
+/* Step 2 date/time */
+.BookingModal_calHeader__GK__O { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.BookingModal_calTitle__SB0KD { font-family: var(--font-sans); font-size: 14px; font-weight: 600; color: var(--text-strong); }
+.BookingModal_calGrid__vciVn { display: grid; grid-template-columns: repeat(7,1fr); grid-gap: 4px; gap: 4px; margin-bottom: 20px; }
+.BookingModal_calDayHead__9zaT9 { font-size: 10px; font-weight: 600; text-align: center; color: var(--text-muted); letter-spacing: 0.06em; padding: 4px 0; }
+.BookingModal_calDay__yCW9L {
+  height: 36px; display: flex; align-items: center; justify-content: center;
+  border-radius: var(--radius-sm); font-size: 13px; cursor: pointer; border: none;
+  background: none; color: var(--text-body);
+  transition: background var(--dur-fast) var(--ease-standard);
+}
+.BookingModal_calDay__yCW9L:hover:not(.BookingModal_calDayDisabled__kZZgM):not(.BookingModal_calDayActive__FW3Sz) { background: var(--surface-tint); }
+.BookingModal_calDayActive__FW3Sz { background: var(--color-primary); color: white; font-weight: 600; }
+.BookingModal_calDayDisabled__kZZgM { color: var(--grey-300); cursor: default; }
+.BookingModal_timeGrid__IfSt_ { display: grid; grid-template-columns: repeat(4,1fr); grid-gap: 8px; gap: 8px; }
+.BookingModal_timeSlot__Z1Rp0 {
+  padding: 10px; text-align: center; border-radius: var(--radius-sm);
+  border: 1px solid var(--border-default); cursor: pointer; background: none;
+  font-family: var(--font-sans); font-size: 13px; color: var(--text-body);
+  transition: all var(--dur-fast) var(--ease-standard);
+}
+.BookingModal_timeSlot__Z1Rp0:hover { border-color: var(--teal-300); background: var(--surface-tint); }
+.BookingModal_timeSlotActive__ZhsLj { background: var(--color-primary); color: white; border-color: var(--color-primary); }
+
+/* Step 3 form */
+.BookingModal_form__zAtMR { display: flex; flex-direction: column; gap: 16px; }
+
+/* Step 4 confirmation */
+.BookingModal_confirm__0lkGu { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px; padding: 12px 0; }
+.BookingModal_checkCircle__zftFG {
+  width: 56px; height: 56px; border-radius: 50%;
+  background: var(--teal-50); display: flex; align-items: center; justify-content: center;
+  color: var(--teal-700);
+}
+.BookingModal_confirmTitle__zzk_X { font-family: var(--font-serif); font-size: 22px; font-weight: 400; color: var(--text-strong); margin: 0; }
+.BookingModal_confirmSub__CgNMM { font-size: 15px; color: var(--text-muted); margin: 0; max-width: 36ch; line-height: 1.6; }
+.BookingModal_summaryBox__hWPRL {
+  background: var(--surface-tint); border-radius: var(--radius-md);
+  padding: 16px 20px; width: 100%;
+  display: flex; flex-direction: column; gap: 10px;
+}
+.BookingModal_summaryRow__btFj1 { display: flex; justify-content: space-between; font-size: 14px; }
+.BookingModal_summaryLabel__qo6M9 { color: var(--text-muted); }
+.BookingModal_summaryVal__Nzr6U { color: var(--text-strong); font-weight: 500; }
+
+/* Nav row */
+.BookingModal_navRow__693uD { display: flex; justify-content: space-between; align-items: center; margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--border-subtle); }
+
+/*!**********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[3]!./src/components/core/Divider.module.css ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************************/
+.Divider_line__ieGMW {
+  flex: 1 1; height: 1px; border: none; margin: 0;
+  background: var(--border-subtle);
+  display: block;
+}
+.Divider_onDark__iaGy5 { background: var(--border-on-dark); }
+.Divider_row__yWh1B { display: flex; align-items: center; gap: 16px; width: 100%; }
+.Divider_label__Fjw_U {
+  font-family: var(--font-sans);
+  font-size: var(--text-eyebrow);
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+  color: var(--text-subtle);
+  white-space: nowrap;
+}
+.Divider_onDark__iaGy5.Divider_label__Fjw_U { color: var(--text-on-dark-muted); }
+.Divider_diamond__UlHis {
+  width: 6px; height: 6px;
+  transform: rotate(45deg);
+  background: var(--teal-400);
+  flex-shrink: 0;
+}
+.Divider_diamondDark__vlHdE { background: var(--teal-300); }
+
+/*!***********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[3]!./src/components/layout/Footer.module.css ***!
+  \***********************************************************************************************************************************************************************************************************************************************************************************/
+.Footer_footer__eNA9m {
+  background: var(--surface-inverse);
+  color: var(--white);
+  padding: var(--section-y) var(--gutter) var(--space-6);
+}
+.Footer_inner__ngCVB { max-width: var(--container-xl); margin: 0 auto; }
+.Footer_grid__WCfx6 {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+  grid-gap: 48px;
+  gap: 48px;
+  align-items: start;
+}
+.Footer_logoImg__pJRqu { height: 40px; width: auto; margin-bottom: 20px; display: block; }
+.Footer_tagline__WuViG { color: var(--text-on-dark-muted); font-size: 15px; line-height: 1.7; max-width: 280px; margin: 0; }
+.Footer_col__TmcuA { display: flex; flex-direction: column; gap: 12px; }
+.Footer_colHead__kslEA {
+  font-family: var(--font-sans); font-size: 11px;
+  letter-spacing: var(--tracking-wider); text-transform: uppercase;
+  color: var(--teal-300); margin-bottom: 4px;
+}
+.Footer_colItem__NclKQ { font-family: var(--font-sans); font-size: 14px; color: var(--text-on-dark-muted); }
+.Footer_colItemWrap__HLyCC { display: flex; flex-direction: column; }
+.Footer_colItemStrong__TFV_8 { font-size: 14px; color: var(--white); font-family: var(--font-sans); }
+.Footer_colLink__GC62z {
+  font-family: var(--font-sans); font-size: 14px; color: var(--text-on-dark-muted);
+  text-decoration: none; cursor: pointer; transition: color var(--dur-fast) var(--ease-standard);
+}
+.Footer_colLink__GC62z:hover { color: var(--white); }
+.Footer_dividerWrap__E2rtz { margin: var(--space-7) 0 var(--space-5); }
+.Footer_bottom__ch0uR { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+.Footer_copy__1rMWy { font-size: 12px; color: var(--text-on-dark-muted); letter-spacing: 0.04em; }
+.Footer_socials__SOcMQ { display: flex; gap: 22px; }
+.Footer_social__MxJPj {
+  font-size: 11px; letter-spacing: var(--tracking-wide); text-transform: uppercase;
+  color: var(--teal-300); cursor: pointer; text-decoration: none;
+  transition: color var(--dur-fast) var(--ease-standard);
+}
+.Footer_social__MxJPj:hover { color: var(--white); }
+
+@media (max-width: 860px) {
+  .Footer_grid__WCfx6 { grid-template-columns: 1fr 1fr; gap: 32px; }
+}
+@media (max-width: 540px) {
+  .Footer_grid__WCfx6 { grid-template-columns: 1fr; gap: 28px; }
+}
+
+/*!*************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[3]!./src/components/core/IconButton.module.css ***!
+  \*************************************************************************************************************************************************************************************************************************************************************************************/
+.IconButton_btn__GRM7d {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background var(--dur-base) var(--ease-standard),
+              color var(--dur-base) var(--ease-standard);
+}
+.IconButton_round__rOPMp { border-radius: var(--radius-pill); }
+.IconButton_sm__xGCbY { width: 34px; height: 34px; }
+.IconButton_md__tN4_e { width: 42px; height: 42px; }
+.IconButton_lg__KRB0Y { width: 50px; height: 50px; }
+.IconButton_solid__6odFs  { background: var(--color-primary); color: var(--color-on-primary); border-color: var(--color-primary); }
+.IconButton_solid__6odFs:hover { background: var(--color-primary-hover); }
+.IconButton_outline__gncjo { background: transparent; color: var(--color-primary); border-color: var(--border-default); }
+.IconButton_outline__gncjo:hover { background: var(--color-primary-soft); }
+.IconButton_ghost___dTZ7  { background: transparent; color: var(--text-strong); }
+.IconButton_ghost___dTZ7:hover { background: var(--color-primary-soft); color: var(--color-primary); }
+
+/*!***********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[3]!./src/components/layout/Header.module.css ***!
+  \***********************************************************************************************************************************************************************************************************************************************************************************/
+.Header_header__hO3lJ {
+  position: -webkit-sticky;
+  position: sticky; top: 0; z-index: 50;
+  background: transparent;
+  border-bottom: 1px solid transparent;
+  transition: background var(--dur-base) var(--ease-standard),
+              border-color var(--dur-base) var(--ease-standard);
+}
+.Header_scrolled__sfZwa {
+  background: rgba(255,255,255,0.82);
+  backdrop-filter: var(--blur-nav);
+  -webkit-backdrop-filter: var(--blur-nav);
+  border-bottom-color: var(--hairline);
+}
+.Header_inner__ry5Nk {
+  max-width: var(--container-xl); margin: 0 auto;
+  padding: 0 var(--gutter); height: 78px;
+  display: flex; align-items: center;
+  justify-content: space-between; gap: 24px;
+}
+.Header_logo__e5KhT { display: inline-flex; align-items: center; }
+.Header_logoImg__JXnqc { height: 34px; width: auto; display: block; }
+.Header_nav__3fHSH { display: flex; align-items: center; gap: 36px; }
+.Header_navLink__LzXns {
+  font-family: var(--font-sans); font-size: 12px; font-weight: 500;
+  letter-spacing: var(--tracking-wide); text-transform: uppercase;
+  color: var(--text-body); padding-bottom: 3px;
+  border-bottom: 1px solid transparent;
+  transition: color var(--dur-fast) var(--ease-standard),
+              border-color var(--dur-fast) var(--ease-standard);
+  text-decoration: none;
+}
+.Header_navLink__LzXns:hover { color: var(--color-primary); }
+.Header_navLinkActive__mJ1Oo { color: var(--color-primary); border-bottom-color: var(--color-primary); }
+.Header_actions__SRauh { display: flex; align-items: center; gap: 10px; }
+.Header_mobileMenu___oHDY {
+  display: none; padding: 8px var(--gutter) 20px;
+  border-top: 1px solid var(--hairline);
+  background: var(--white);
+}
+.Header_mobileLinks__s6Pk8 { display: flex; flex-direction: column; gap: 4px; }
+.Header_mobileLink__wunBc {
+  padding: 12px 0; font-size: 14px; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--text-body);
+  border-bottom: 1px solid var(--hairline);
+  text-decoration: none; display: block;
+}
+.Header_mobileTh__R7jMS { color: var(--text-subtle); margin-left: 8px; text-transform: none; letter-spacing: 0; font-family: var(--font-thai-sans); font-size: 13px; }
+.Header_mobileBookBtn__kyCQt { margin-top: 14px; }
+
+@media (max-width: 880px) {
+  .Header_nav__3fHSH { display: none; }
+  .Header_desktopBook__Fekeo { display: none; }
+  .Header_mobileMenuBtn__XrV0l { display: flex !important; }
+}
+@media (min-width: 881px) {
+  .Header_mobileMenuBtn__XrV0l { display: none; }
+}
+
+/*!**************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./src/styles/tokens/colors.css ***!
+  \**************************************************************************************************************************************************************************************************************************************************************************/
+/* ============================================================
+   The Esquire — Color System
+   ============================================================ */
+:root {
+  --teal-950: #021E26; --teal-900: #022B36; --teal-800: #033A49;
+  --teal-700: #034A5D; --teal-600: #0B5C71; --teal-500: #1C7388;
+  --teal-400: #4593A4; --teal-300: #7FB4C0; --teal-200: #B6D5DC;
+  --teal-100: #DCEAEE; --teal-50:  #EEF6F8;
+  --ink:       #0A1F26; --ink-soft:  #1C2E34;
+  --grey-900: #2B2F31; --grey-800: #3C4143; --grey-700: #4D5356;
+  --grey-600: #656B6E; --grey-500: #808080; --grey-400: #9CA2A4;
+  --grey-300: #C3C8CA; --grey-200: #E2E6E7; --grey-150: #ECEFEF;
+  --grey-100: #F4F5F6;
+  --alice-blue: #F0F8FF; --white: #FFFFFF; --off-white: #FBFCFD;
+  --success-600: #2E7D5B; --success-50:  #E9F4EF;
+  --warning-600: #B5862E; --warning-50:  #F8F1E2;
+  --danger-600:  #A53A45; --danger-50:   #F8ECEE;
+  /* Semantic aliases */
+  --color-primary:        var(--teal-700);
+  --color-primary-hover:  var(--teal-800);
+  --color-primary-active: var(--teal-900);
+  --color-primary-soft:   var(--teal-50);
+  --color-on-primary:     var(--white);
+  --text-strong:  var(--ink);
+  --text-body:    var(--ink-soft);
+  --text-muted:   var(--grey-600);
+  --text-subtle:  var(--grey-500);
+  --text-on-dark: var(--white);
+  --text-on-dark-muted: rgba(255,255,255,0.66);
+  --text-link:    var(--teal-700);
+  --surface-page:    var(--white);
+  --surface-raised:  var(--white);
+  --surface-tint:    var(--alice-blue);
+  --surface-tint-2:  var(--teal-50);
+  --surface-muted:   var(--grey-100);
+  --surface-inverse: var(--teal-900);
+  --surface-inverse-2: var(--teal-700);
+  --border-subtle:  var(--grey-200);
+  --border-default: var(--grey-300);
+  --border-strong:  var(--grey-400);
+  --border-on-dark: rgba(255,255,255,0.18);
+  --hairline:       rgba(10,31,38,0.10);
+  --focus-ring: rgba(3,74,93,0.35);
+}
+/*!******************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./src/styles/tokens/typography.css ***!
+  \******************************************************************************************************************************************************************************************************************************************************************************/
+/* ============================================================
+   The Esquire — Typography System
+   ============================================================ */
+:root {
+  --font-serif: "Baskervville", "Noto Serif Thai", Georgia, "Times New Roman", serif;
+  --font-sans:  "Jost", "IBM Plex Sans Thai", "Century Gothic", "Helvetica Neue", Arial, sans-serif;
+  --font-thai-serif: "Noto Serif Thai", "Baskervville", serif;
+  --font-thai-sans:  "IBM Plex Sans Thai", "Jost", sans-serif;
+  --weight-light:   300; --weight-regular: 400;
+  --weight-medium:  500; --weight-semibold: 600; --weight-bold: 700;
+  --text-display: clamp(3rem, 1.6rem + 5.8vw, 6rem);
+  --text-h1: clamp(2.4rem, 1.5rem + 3.4vw, 4rem);
+  --text-h2: clamp(1.9rem, 1.35rem + 2.1vw, 2.85rem);
+  --text-h3: clamp(1.5rem, 1.2rem + 1.2vw, 2.05rem);
+  --text-h4: clamp(1.25rem, 1.08rem + 0.6vw, 1.5rem);
+  --text-h5: 1.125rem;
+  --text-lead: clamp(1.125rem, 1.04rem + 0.34vw, 1.3rem);
+  --text-base: 1rem; --text-sm: 0.875rem;
+  --text-xs: 0.75rem; --text-eyebrow: 0.78rem;
+  --leading-tight: 1.08; --leading-snug: 1.22;
+  --leading-normal: 1.5; --leading-relaxed: 1.7;
+  --tracking-display: -0.01em; --tracking-tight: -0.005em;
+  --tracking-normal: 0em; --tracking-wide: 0.08em;
+  --tracking-wider: 0.18em; --tracking-logo: 0.3em;
+  --type-display-family: var(--font-serif);
+  --type-heading-family: var(--font-serif);
+  --type-body-family:    var(--font-sans);
+  --type-label-family:   var(--font-sans);
+}
+/*!***************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./src/styles/tokens/spacing.css ***!
+  \***************************************************************************************************************************************************************************************************************************************************************************/
+/* ============================================================
+   The Esquire — Spacing, Radii & Layout
+   ============================================================ */
+:root {
+  --space-0: 0; --space-1: 0.25rem; --space-2: 0.5rem;
+  --space-3: 0.75rem; --space-4: 1rem; --space-5: 1.5rem;
+  --space-6: 2rem; --space-7: 3rem; --space-8: 4rem;
+  --space-9: 6rem; --space-10: 8rem;
+  --section-y: clamp(4rem, 2.5rem + 6vw, 8rem);
+  --section-y-tight: clamp(2.5rem, 1.8rem + 3vw, 4.5rem);
+  --radius-xs: 2px; --radius-sm: 4px; --radius-md: 8px;
+  --radius-lg: 14px; --radius-xl: 22px; --radius-pill: 999px;
+  --container-sm: 640px; --container-md: 860px;
+  --container-lg: 1140px; --container-xl: 1320px;
+  --gutter: clamp(1.25rem, 0.6rem + 2.6vw, 3rem);
+}
+/*!***************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./src/styles/tokens/effects.css ***!
+  \***************************************************************************************************************************************************************************************************************************************************************************/
+/* ============================================================
+   The Esquire — Elevation, Borders, Motion
+   ============================================================ */
+:root {
+  --shadow-xs:  0 1px 2px rgba(10,31,38,0.06);
+  --shadow-sm:  0 2px 8px rgba(10,31,38,0.07);
+  --shadow-md:  0 10px 28px -10px rgba(10,31,38,0.18);
+  --shadow-lg:  0 24px 56px -20px rgba(10,31,38,0.24);
+  --shadow-xl:  0 40px 90px -28px rgba(3,74,93,0.30);
+  --shadow-focus: 0 0 0 3px var(--focus-ring);
+  --shadow-card:       0 1px 2px rgba(10,31,38,0.05), 0 12px 30px -16px rgba(10,31,38,0.16);
+  --shadow-card-hover: 0 2px 6px rgba(10,31,38,0.07), 0 26px 56px -22px rgba(3,74,93,0.26);
+  --border-hair: 1px; --border-thick: 1.5px;
+  --ease-standard: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-emphasis: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out:   cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 140ms; --dur-base: 240ms;
+  --dur-slow: 420ms; --dur-slower: 680ms;
+  --blur-nav:     saturate(140%) blur(14px);
+  --blur-overlay: blur(3px);
+  --scrim-dark:  linear-gradient(180deg, rgba(10,31,38,0) 0%, rgba(10,31,38,0.62) 100%);
+  --scrim-image: linear-gradient(180deg, rgba(2,30,38,0.30) 0%, rgba(2,30,38,0.10) 40%, rgba(2,30,38,0.55) 100%);
+}
+/*!************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./src/styles/tokens/base.css ***!
+  \************************************************************************************************************************************************************************************************************************************************************************/
+/* ============================================================
+   The Esquire — Base element defaults
+   ============================================================ */
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--text-body);
+  background: var(--surface-page);
+  font-weight: var(--weight-regular);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+h1, h2, h3, h4 {
+  font-family: var(--font-serif);
+  color: var(--text-strong);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-tight);
+  margin: 0 0 0.5em;
+  text-wrap: balance;
+}
+h1 { font-size: var(--text-h1); line-height: var(--leading-tight); }
+h2 { font-size: var(--text-h2); }
+h3 { font-size: var(--text-h3); }
+h4 { font-size: var(--text-h4); }
+p { margin: 0 0 1em; text-wrap: pretty; }
+a { color: var(--text-link); text-decoration: none; transition: color var(--dur-fast) var(--ease-standard); }
+a:hover { color: var(--color-primary-hover); }
+small { font-size: var(--text-sm); }
+::selection { background: var(--teal-200); color: var(--ink); }
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: var(--text-eyebrow);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+/*!********************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./src/styles/globals.css ***!
+  \********************************************************************************************************************************************************************************************************************************************************************/
+

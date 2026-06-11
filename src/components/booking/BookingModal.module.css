@@ -1,0 +1,101 @@
+.overlay {
+  position: fixed; inset: 0; z-index: 200;
+  background: rgba(10,31,38,0.55);
+  backdrop-filter: var(--blur-overlay);
+  display: flex; align-items: center; justify-content: center;
+  padding: var(--space-5);
+  animation: fadeIn var(--dur-base) var(--ease-standard);
+}
+@keyframes fadeIn { from { opacity: 0 } to { opacity: 1 } }
+.panel {
+  background: var(--white); border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xl); width: 100%; max-width: 620px;
+  max-height: 90vh; overflow-y: auto;
+  animation: slideUp var(--dur-base) var(--ease-emphasis);
+}
+@keyframes slideUp { from { transform: translateY(24px); opacity: 0 } to { transform: translateY(0); opacity: 1 } }
+.head {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 24px 28px 0;
+}
+.headTitle { font-family: var(--font-serif); font-size: 22px; font-weight: 400; color: var(--text-strong); margin: 0; }
+.closeBtn {
+  background: none; border: none; cursor: pointer;
+  color: var(--text-muted); padding: 4px; display: inline-flex;
+  border-radius: var(--radius-sm); transition: color var(--dur-fast) var(--ease-standard);
+}
+.closeBtn:hover { color: var(--text-strong); }
+.progress { display: flex; gap: 6px; padding: 16px 28px 0; }
+.dot {
+  height: 3px; flex: 1; border-radius: 999px;
+  background: var(--grey-200);
+  transition: background var(--dur-base) var(--ease-standard);
+}
+.dotActive { background: var(--color-primary); }
+.body { padding: 24px 28px 28px; }
+.stepTitle { font-family: var(--font-serif); font-size: 18px; font-weight: 400; color: var(--text-strong); margin: 0 0 16px; }
+
+/* Step 1 service grid */
+.cats { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+.serviceGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-height: 340px; overflow-y: auto; }
+.serviceItem {
+  display: flex; flex-direction: column; gap: 4px;
+  padding: 14px 16px; border-radius: var(--radius-md);
+  border: 1.5px solid var(--border-subtle); cursor: pointer;
+  transition: border-color var(--dur-base) var(--ease-standard),
+              background var(--dur-base) var(--ease-standard);
+  background: none;
+  text-align: left;
+}
+.serviceItem:hover { border-color: var(--teal-300); background: var(--surface-tint); }
+.serviceItemActive { border-color: var(--color-primary); background: var(--teal-50); }
+.serviceItemName { font-family: var(--font-sans); font-size: 14px; font-weight: 500; color: var(--text-strong); }
+.serviceItemPrice { font-family: var(--font-serif); font-size: 13px; color: var(--color-primary); }
+
+/* Step 2 date/time */
+.calHeader { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.calTitle { font-family: var(--font-sans); font-size: 14px; font-weight: 600; color: var(--text-strong); }
+.calGrid { display: grid; grid-template-columns: repeat(7,1fr); gap: 4px; margin-bottom: 20px; }
+.calDayHead { font-size: 10px; font-weight: 600; text-align: center; color: var(--text-muted); letter-spacing: 0.06em; padding: 4px 0; }
+.calDay {
+  height: 36px; display: flex; align-items: center; justify-content: center;
+  border-radius: var(--radius-sm); font-size: 13px; cursor: pointer; border: none;
+  background: none; color: var(--text-body);
+  transition: background var(--dur-fast) var(--ease-standard);
+}
+.calDay:hover:not(.calDayDisabled):not(.calDayActive) { background: var(--surface-tint); }
+.calDayActive { background: var(--color-primary); color: white; font-weight: 600; }
+.calDayDisabled { color: var(--grey-300); cursor: default; }
+.timeGrid { display: grid; grid-template-columns: repeat(4,1fr); gap: 8px; }
+.timeSlot {
+  padding: 10px; text-align: center; border-radius: var(--radius-sm);
+  border: 1px solid var(--border-default); cursor: pointer; background: none;
+  font-family: var(--font-sans); font-size: 13px; color: var(--text-body);
+  transition: all var(--dur-fast) var(--ease-standard);
+}
+.timeSlot:hover { border-color: var(--teal-300); background: var(--surface-tint); }
+.timeSlotActive { background: var(--color-primary); color: white; border-color: var(--color-primary); }
+
+/* Step 3 form */
+.form { display: flex; flex-direction: column; gap: 16px; }
+
+/* Step 4 confirmation */
+.confirm { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px; padding: 12px 0; }
+.checkCircle {
+  width: 56px; height: 56px; border-radius: 50%;
+  background: var(--teal-50); display: flex; align-items: center; justify-content: center;
+  color: var(--teal-700);
+}
+.confirmTitle { font-family: var(--font-serif); font-size: 22px; font-weight: 400; color: var(--text-strong); margin: 0; }
+.confirmSub { font-size: 15px; color: var(--text-muted); margin: 0; max-width: 36ch; line-height: 1.6; }
+.summaryBox {
+  background: var(--surface-tint); border-radius: var(--radius-md);
+  padding: 16px 20px; width: 100%;
+  display: flex; flex-direction: column; gap: 10px;
+}
+.summaryRow { display: flex; justify-content: space-between; font-size: 14px; }
+.summaryLabel { color: var(--text-muted); }
+.summaryVal { color: var(--text-strong); font-weight: 500; }
+
+/* Nav row */
+.navRow { display: flex; justify-content: space-between; align-items: center; margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--border-subtle); }

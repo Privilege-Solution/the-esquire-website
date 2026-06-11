@@ -1,0 +1,12 @@
+.wrap { display: flex; align-items: flex-start; gap: 10px; cursor: pointer; }
+.input { position: absolute; opacity: 0; width: 0; height: 0; }
+.box {
+  width: 18px; height: 18px; flex-shrink: 0; margin-top: 1px;
+  border: 1.5px solid var(--border-default); border-radius: var(--radius-xs);
+  background: var(--white); display: flex; align-items: center; justify-content: center;
+  transition: background var(--dur-base) var(--ease-standard),
+              border-color var(--dur-base) var(--ease-standard);
+}
+.checked .box { background: var(--color-primary); border-color: var(--color-primary); }
+.label { font-family: var(--font-sans); font-size: 14px; color: var(--text-body); line-height: 1.45; }
+.errorMsg { font-family: var(--font-sans); font-size: 12px; color: var(--danger-600); margin-top: 4px; }

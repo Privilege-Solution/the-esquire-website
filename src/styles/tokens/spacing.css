@@ -1,0 +1,16 @@
+/* ============================================================
+   The Esquire — Spacing, Radii & Layout
+   ============================================================ */
+:root {
+  --space-0: 0; --space-1: 0.25rem; --space-2: 0.5rem;
+  --space-3: 0.75rem; --space-4: 1rem; --space-5: 1.5rem;
+  --space-6: 2rem; --space-7: 3rem; --space-8: 4rem;
+  --space-9: 6rem; --space-10: 8rem;
+  --section-y: clamp(4rem, 2.5rem + 6vw, 8rem);
+  --section-y-tight: clamp(2.5rem, 1.8rem + 3vw, 4.5rem);
+  --radius-xs: 2px; --radius-sm: 4px; --radius-md: 8px;
+  --radius-lg: 14px; --radius-xl: 22px; --radius-pill: 999px;
+  --container-sm: 640px; --container-md: 860px;
+  --container-lg: 1140px; --container-xl: 1320px;
+  --gutter: clamp(1.25rem, 0.6rem + 2.6vw, 3rem);
+}

@@ -1,0 +1,45 @@
+# .cursorrules — The Esquire Next.js project
+
+## Design system
+- All colours, font names, spacing, radii, shadows and timing values come from CSS custom
+  properties defined in src/styles/tokens/. NEVER hardcode hex values that exist as tokens.
+- NEVER hardcode font names — use var(--font-serif) or var(--font-sans).
+- NEVER hardcode spacing in px if a --space-N token matches.
+- Token files: colors.css, typography.css, spacing.css, effects.css, base.css
+
+## Components
+- Use components from src/components/core/ and src/components/forms/.
+- Always import using the @/ path alias: import { Button } from "@/components/core/Button"
+- Do not use any UI library (shadcn, MUI, Chakra) — use only our own components.
+
+## Styling
+- Use CSS Modules (.module.css) for all component styles.
+- Use the .eyebrow class (defined in base.css) for letterspaced uppercase labels.
+- Section wrappers: padding-block var(--section-y), padding-inline var(--gutter).
+- Max content width: var(--container-xl) with margin: 0 auto.
+
+## Typography rules
+- H1–H4 use font-family var(--font-serif), font-weight 400 (not bold).
+- Body copy, buttons, labels: font-family var(--font-sans).
+- Buttons: letter-spacing var(--tracking-wider), text-transform uppercase.
+- Eyebrow text: font-size var(--text-eyebrow), letter-spacing var(--tracking-wider),
+  text-transform uppercase, color var(--color-primary).
+
+## Next.js conventions
+- App Router only — no pages/ directory.
+- Server components by default; add "use client" only when needed (scroll listeners,
+  state, event handlers).
+- Use next/image for all img tags with proper width/height or fill props.
+- Use next/font for loading fonts (already set up in layout.tsx).
+- Use generateStaticParams for dynamic routes that have known slugs at build time.
+- Keep data fetching at the page level; pass data down as props.
+
+## Bilingual (EN/TH)
+- Service names and nav items have Thai translations in lib/data.ts.
+- Render Thai text with font-family var(--font-thai-sans) or var(--font-thai-serif).
+- Thai labels appear alongside EN labels in nav and service cards.
+
+## Booking
+- To open the booking modal from any component: const { openBooking } = useBooking()
+- BookingProvider wraps the entire app in layout.tsx.
+- Pass a service id to pre-select: openBooking(service.id)

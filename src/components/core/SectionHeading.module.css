@@ -1,0 +1,39 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-3);
+  max-width: 720px;
+}
+.center { align-items: center; text-align: center; max-width: 640px; margin-inline: auto; }
+.eyebrowRow { display: flex; align-items: center; gap: 12px; }
+.rule { width: 28px; height: 1px; background: var(--color-primary); flex-shrink: 0; }
+.ruleDark { background: var(--teal-300); }
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: var(--text-eyebrow);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+.eyebrowDark { color: var(--teal-300); }
+.title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-weight: var(--weight-regular);
+  font-size: var(--text-h2);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-tight);
+  color: var(--text-strong);
+}
+.titleDark { color: var(--text-on-dark); }
+.intro {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--text-lead);
+  line-height: var(--leading-relaxed);
+  font-weight: var(--weight-light);
+  color: var(--text-muted);
+}
+.introDark { color: var(--text-on-dark-muted); }

@@ -1,0 +1,29 @@
+/* ============================================================
+   The Esquire — Typography System
+   ============================================================ */
+:root {
+  --font-serif: "Baskervville", "Noto Serif Thai", Georgia, "Times New Roman", serif;
+  --font-sans:  "Jost", "IBM Plex Sans Thai", "Century Gothic", "Helvetica Neue", Arial, sans-serif;
+  --font-thai-serif: "Noto Serif Thai", "Baskervville", serif;
+  --font-thai-sans:  "IBM Plex Sans Thai", "Jost", sans-serif;
+  --weight-light:   300; --weight-regular: 400;
+  --weight-medium:  500; --weight-semibold: 600; --weight-bold: 700;
+  --text-display: clamp(3rem, 1.6rem + 5.8vw, 6rem);
+  --text-h1: clamp(2.4rem, 1.5rem + 3.4vw, 4rem);
+  --text-h2: clamp(1.9rem, 1.35rem + 2.1vw, 2.85rem);
+  --text-h3: clamp(1.5rem, 1.2rem + 1.2vw, 2.05rem);
+  --text-h4: clamp(1.25rem, 1.08rem + 0.6vw, 1.5rem);
+  --text-h5: 1.125rem;
+  --text-lead: clamp(1.125rem, 1.04rem + 0.34vw, 1.3rem);
+  --text-base: 1rem; --text-sm: 0.875rem;
+  --text-xs: 0.75rem; --text-eyebrow: 0.78rem;
+  --leading-tight: 1.08; --leading-snug: 1.22;
+  --leading-normal: 1.5; --leading-relaxed: 1.7;
+  --tracking-display: -0.01em; --tracking-tight: -0.005em;
+  --tracking-normal: 0em; --tracking-wide: 0.08em;
+  --tracking-wider: 0.18em; --tracking-logo: 0.3em;
+  --type-display-family: var(--font-serif);
+  --type-heading-family: var(--font-serif);
+  --type-body-family:    var(--font-sans);
+  --type-label-family:   var(--font-sans);
+}

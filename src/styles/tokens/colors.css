@@ -1,0 +1,44 @@
+/* ============================================================
+   The Esquire — Color System
+   ============================================================ */
+:root {
+  --teal-950: #021E26; --teal-900: #022B36; --teal-800: #033A49;
+  --teal-700: #034A5D; --teal-600: #0B5C71; --teal-500: #1C7388;
+  --teal-400: #4593A4; --teal-300: #7FB4C0; --teal-200: #B6D5DC;
+  --teal-100: #DCEAEE; --teal-50:  #EEF6F8;
+  --ink:       #0A1F26; --ink-soft:  #1C2E34;
+  --grey-900: #2B2F31; --grey-800: #3C4143; --grey-700: #4D5356;
+  --grey-600: #656B6E; --grey-500: #808080; --grey-400: #9CA2A4;
+  --grey-300: #C3C8CA; --grey-200: #E2E6E7; --grey-150: #ECEFEF;
+  --grey-100: #F4F5F6;
+  --alice-blue: #F0F8FF; --white: #FFFFFF; --off-white: #FBFCFD;
+  --success-600: #2E7D5B; --success-50:  #E9F4EF;
+  --warning-600: #B5862E; --warning-50:  #F8F1E2;
+  --danger-600:  #A53A45; --danger-50:   #F8ECEE;
+  /* Semantic aliases */
+  --color-primary:        var(--teal-700);
+  --color-primary-hover:  var(--teal-800);
+  --color-primary-active: var(--teal-900);
+  --color-primary-soft:   var(--teal-50);
+  --color-on-primary:     var(--white);
+  --text-strong:  var(--ink);
+  --text-body:    var(--ink-soft);
+  --text-muted:   var(--grey-600);
+  --text-subtle:  var(--grey-500);
+  --text-on-dark: var(--white);
+  --text-on-dark-muted: rgba(255,255,255,0.66);
+  --text-link:    var(--teal-700);
+  --surface-page:    var(--white);
+  --surface-raised:  var(--white);
+  --surface-tint:    var(--alice-blue);
+  --surface-tint-2:  var(--teal-50);
+  --surface-muted:   var(--grey-100);
+  --surface-inverse: var(--teal-900);
+  --surface-inverse-2: var(--teal-700);
+  --border-subtle:  var(--grey-200);
+  --border-default: var(--grey-300);
+  --border-strong:  var(--grey-400);
+  --border-on-dark: rgba(255,255,255,0.18);
+  --hairline:       rgba(10,31,38,0.10);
+  --focus-ring: rgba(3,74,93,0.35);
+}

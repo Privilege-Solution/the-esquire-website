@@ -1,0 +1,57 @@
+.header {
+  position: sticky; top: 0; z-index: 50;
+  background: transparent;
+  border-bottom: 1px solid transparent;
+  transition: background var(--dur-base) var(--ease-standard),
+              border-color var(--dur-base) var(--ease-standard);
+}
+.scrolled {
+  background: rgba(255,255,255,0.82);
+  backdrop-filter: var(--blur-nav);
+  -webkit-backdrop-filter: var(--blur-nav);
+  border-bottom-color: var(--hairline);
+}
+.inner {
+  max-width: var(--container-xl); margin: 0 auto;
+  padding: 0 var(--gutter); height: 78px;
+  display: flex; align-items: center;
+  justify-content: space-between; gap: 24px;
+}
+.logo { display: inline-flex; align-items: center; }
+.logoImg { height: 34px; width: auto; display: block; }
+.nav { display: flex; align-items: center; gap: 36px; }
+.navLink {
+  font-family: var(--font-sans); font-size: 12px; font-weight: 500;
+  letter-spacing: var(--tracking-wide); text-transform: uppercase;
+  color: var(--text-body); padding-bottom: 3px;
+  border-bottom: 1px solid transparent;
+  transition: color var(--dur-fast) var(--ease-standard),
+              border-color var(--dur-fast) var(--ease-standard);
+  text-decoration: none;
+}
+.navLink:hover { color: var(--color-primary); }
+.navLinkActive { color: var(--color-primary); border-bottom-color: var(--color-primary); }
+.actions { display: flex; align-items: center; gap: 10px; }
+.mobileMenu {
+  display: none; padding: 8px var(--gutter) 20px;
+  border-top: 1px solid var(--hairline);
+  background: var(--white);
+}
+.mobileLinks { display: flex; flex-direction: column; gap: 4px; }
+.mobileLink {
+  padding: 12px 0; font-size: 14px; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--text-body);
+  border-bottom: 1px solid var(--hairline);
+  text-decoration: none; display: block;
+}
+.mobileTh { color: var(--text-subtle); margin-left: 8px; text-transform: none; letter-spacing: 0; font-family: var(--font-thai-sans); font-size: 13px; }
+.mobileBookBtn { margin-top: 14px; }
+
+@media (max-width: 880px) {
+  .nav { display: none; }
+  .desktopBook { display: none; }
+  .mobileMenuBtn { display: flex !important; }
+}
+@media (min-width: 881px) {
+  .mobileMenuBtn { display: none; }
+}

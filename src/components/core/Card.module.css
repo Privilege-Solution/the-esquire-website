@@ -1,0 +1,23 @@
+.card {
+  background: var(--surface-raised);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow var(--dur-base) var(--ease-standard),
+              transform var(--dur-base) var(--ease-standard);
+}
+.interactive { cursor: pointer; }
+.interactive:hover {
+  box-shadow: var(--shadow-card-hover);
+  transform: translateY(-3px);
+}
+.imageWrap { overflow: hidden; flex-shrink: 0; }
+.image {
+  width: 100%; height: 100%; object-fit: cover; display: block;
+  transition: transform var(--dur-slow) var(--ease-emphasis);
+}
+.interactive:hover .image { transform: scale(1.04); }
+.body { display: flex; flex-direction: column; flex: 1; padding: var(--space-5); }

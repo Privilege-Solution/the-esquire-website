@@ -1,0 +1,10 @@
+.section {
+  padding: var(--section-y) var(--gutter);
+}
+.tight {
+  padding-block: var(--section-y-tight);
+}
+.inner {
+  max-width: var(--container-xl);
+  margin: 0 auto;
+}

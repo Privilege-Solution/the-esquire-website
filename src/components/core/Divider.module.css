@@ -1,0 +1,23 @@
+.line {
+  flex: 1; height: 1px; border: none; margin: 0;
+  background: var(--border-subtle);
+  display: block;
+}
+.onDark { background: var(--border-on-dark); }
+.row { display: flex; align-items: center; gap: 16px; width: 100%; }
+.label {
+  font-family: var(--font-sans);
+  font-size: var(--text-eyebrow);
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+  color: var(--text-subtle);
+  white-space: nowrap;
+}
+.onDark.label { color: var(--text-on-dark-muted); }
+.diamond {
+  width: 6px; height: 6px;
+  transform: rotate(45deg);
+  background: var(--teal-400);
+  flex-shrink: 0;
+}
+.diamondDark { background: var(--teal-300); }

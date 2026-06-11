@@ -1,0 +1,12 @@
+.avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+  background: var(--teal-100);
+  color: var(--teal-700);
+  font-family: var(--font-serif);
+  font-weight: var(--weight-regular);
+  flex-shrink: 0;
+}
