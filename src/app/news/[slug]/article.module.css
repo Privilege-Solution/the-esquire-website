@@ -1,0 +1,21 @@
+.hero {
+  position: relative; height: min(50vh, 440px);
+  display: flex; align-items: flex-end; overflow: hidden;
+}
+.heroImg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.heroScrim { position: absolute; inset: 0; background: var(--scrim-image); }
+.heroContent {
+  position: relative; padding: 0 var(--gutter) clamp(2rem,4vw,3rem);
+  max-width: var(--container-lg); margin: 0 auto; width: 100%;
+}
+.heroTitle { margin: 12px 0 0; font-family: var(--font-serif); font-weight: 400; font-size: var(--text-h1); color: #fff; line-height: 1.15; }
+.meta { display: flex; gap: 12px; align-items: center; }
+.date { font-family: var(--font-sans); font-size: 13px; color: rgba(255,255,255,0.75); }
+
+.article {
+  max-width: var(--container-lg); margin: 0 auto;
+  padding: var(--section-y) var(--gutter);
+}
+.lead { font-size: var(--text-lead); line-height: var(--leading-relaxed); color: var(--text-body); font-weight: 300; margin: 0 0 var(--space-7); }
+.body p { font-size: 16px; line-height: 1.75; color: var(--text-body); margin: 0 0 var(--space-5); }
+.back { margin-top: var(--space-8); }

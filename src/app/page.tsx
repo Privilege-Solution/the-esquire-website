@@ -31,7 +31,7 @@ export default function HomePage() {
               intro="The Esquire manages homes and rentals across Phuket — the cleaning, the repairs and the small things that keep a property cared for. Fewer suppliers, one standard, one number to call."
             />
             <div style={{ marginTop: 28 }}>
-              <Button variant="secondary" href="/about">Our story</Button>
+              <Button variant="secondary" href="/news">News & activities</Button>
             </div>
           </div>
           <div className={styles.splitImage}>

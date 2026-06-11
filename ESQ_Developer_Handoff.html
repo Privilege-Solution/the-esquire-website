@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Esquire — Developer Handoff</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Baskervville:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --teal-950: #021E26; --teal-900: #022B36; --teal-800: #033A49;
+    --teal-700: #034A5D; --teal-600: #0B5C71; --teal-500: #1C7388;
+    --teal-400: #4593A4; --teal-300: #7FB4C0; --teal-200: #B6D5DC;
+    --teal-100: #DCEAEE; --teal-50: #EEF6F8;
+    --ink: #0A1F26; --ink-soft: #1C2E34;
+    --grey-900: #2B2F31; --grey-700: #4D5356; --grey-600: #656B6E;
+    --grey-500: #808080; --grey-300: #C3C8CA; --grey-200: #E2E6E7;
+    --grey-150: #ECEFEF; --grey-100: #F4F5F6;
+    --alice-blue: #F0F8FF; --white: #FFFFFF; --off-white: #FBFCFD;
+    --success-600: #2E7D5B; --warning-600: #B5862E; --danger-600: #A53A45;
+    --font-serif: "Baskervville", Georgia, serif;
+    --font-sans: "Jost", "Helvetica Neue", Arial, sans-serif;
+    --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+    --radius-sm: 4px; --radius-md: 8px; --radius-lg: 14px; --radius-pill: 999px;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; font-family: var(--font-sans); font-size: 15px;
+    line-height: 1.6; color: var(--ink-soft); background: var(--white);
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--teal-700); }
+
+  /* ---- Cover ---- */
+  .cover {
+    background: var(--teal-900);
+    color: white;
+    padding: 80px 60px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: end;
+    gap: 40px;
+    min-height: 220px;
+  }
+  .cover h1 { font-family: var(--font-serif); font-size: 42px; font-weight: 400; margin: 0 0 8px; }
+  .cover-sub { font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--teal-300); margin: 0; }
+  .cover-meta { text-align: right; font-size: 12px; color: rgba(255,255,255,0.5); }
+  .cover-meta strong { display: block; font-size: 13px; color: var(--teal-200); margin-bottom: 4px; }
+
+  /* ---- Nav sidebar ---- */
+  .layout { display: grid; grid-template-columns: 220px 1fr; min-height: 100vh; }
+  .sidebar {
+    background: var(--grey-100);
+    border-right: 1px solid var(--grey-200);
+    padding: 32px 0;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+  }
+  .sidebar-section { padding: 0 20px; margin-bottom: 24px; }
+  .sidebar-label {
+    font-size: 10px; font-weight: 600; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--grey-500); margin-bottom: 6px;
+  }
+  .sidebar a {
+    display: block; padding: 6px 12px; font-size: 13px; color: var(--grey-700);
+    text-decoration: none; border-radius: var(--radius-sm);
+    transition: background 120ms, color 120ms;
+  }
+  .sidebar a:hover { background: var(--grey-200); color: var(--ink); }
+
+  /* ---- Main content ---- */
+  .main { padding: 60px; max-width: 900px; }
+  .section { margin-bottom: 72px; }
+  .section-title {
+    font-family: var(--font-serif); font-size: 28px; font-weight: 400;
+    color: var(--ink); margin: 0 0 6px;
+    padding-bottom: 16px; border-bottom: 1px solid var(--grey-200);
+  }
+  .section-intro { color: var(--grey-600); margin: 12px 0 32px; max-width: 60ch; }
+  h3 { font-family: var(--font-sans); font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal-700); margin: 32px 0 12px; }
+
+  /* ---- Color swatches ---- */
+  .color-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 12px; }
+  .swatch { border-radius: var(--radius-md); overflow: hidden; }
+  .swatch-chip { height: 64px; }
+  .swatch-info { padding: 8px; background: var(--grey-100); }
+  .swatch-name { font-size: 11px; font-weight: 600; color: var(--ink); }
+  .swatch-hex  { font-size: 10px; font-family: var(--font-mono); color: var(--grey-600); margin-top: 2px; }
+
+  /* ---- Type specimens ---- */
+  .type-row { display: grid; grid-template-columns: 160px 1fr; gap: 16px; align-items: baseline; padding: 16px 0; border-bottom: 1px solid var(--grey-150); }
+  .type-meta { font-size: 11px; font-family: var(--font-mono); color: var(--grey-600); line-height: 1.5; }
+  .type-label { font-size: 10px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--grey-500); display: block; margin-bottom: 4px; }
+
+  /* ---- Spacing ---- */
+  .space-row { display: grid; grid-template-columns: 120px 60px 1fr; gap: 16px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--grey-150); }
+  .space-bar { height: 12px; background: var(--teal-200); border-radius: 2px; }
+  .space-meta { font-family: var(--font-mono); font-size: 12px; color: var(--grey-700); }
+
+  /* ---- Shadow cards ---- */
+  .shadow-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .shadow-card { background: var(--white); border-radius: var(--radius-md); padding: 24px; text-align: center; }
+  .shadow-name { font-size: 11px; font-weight: 600; color: var(--ink); margin-top: 8px; }
+  .shadow-val  { font-family: var(--font-mono); font-size: 9px; color: var(--grey-600); margin-top: 4px; word-break: break-all; }
+
+  /* ---- Component examples ---- */
+  .component-row { padding: 24px; background: var(--grey-100); border-radius: var(--radius-md); margin-bottom: 12px; }
+  .component-label { font-size: 10px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--grey-500); margin-bottom: 16px; }
+  .demo-btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 12px 24px; border-radius: var(--radius-sm);
+    font-family: var(--font-sans); font-size: 11px; font-weight: 500;
+    letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; border: 1px solid transparent;
+  }
+  .demo-input {
+    padding: 11px 14px; border: 1px solid var(--grey-300); border-radius: var(--radius-sm);
+    font-family: var(--font-sans); font-size: 15px; color: var(--ink-soft); background: var(--white); width: 240px;
+  }
+
+  /* ---- Pages inventory ---- */
+  .pages-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .page-card {
+    border: 1px solid var(--grey-200); border-radius: var(--radius-md);
+    padding: 20px; background: var(--off-white);
+  }
+  .page-card h4 { font-family: var(--font-serif); font-size: 18px; font-weight: 400; color: var(--ink); margin: 0 0 6px; }
+  .page-card p  { font-size: 13px; color: var(--grey-600); margin: 0 0 10px; }
+  .page-card .template { font-family: var(--font-mono); font-size: 11px; color: var(--teal-700); }
+
+  /* ---- Checklist ---- */
+  .checklist { list-style: none; padding: 0; margin: 0; }
+  .checklist li {
+    display: grid; grid-template-columns: 20px 1fr;
+    gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--grey-150);
+    font-size: 14px; align-items: start;
+  }
+  .checklist li::before {
+    content: ""; width: 16px; height: 16px; border: 1.5px solid var(--grey-300);
+    border-radius: 3px; display: block; margin-top: 2px; flex-shrink: 0;
+  }
+  .checklist li strong { color: var(--ink); }
+  .checklist li span { display: block; font-size: 12px; color: var(--grey-600); margin-top: 2px; }
+
+  /* ---- Plugin table ---- */
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { text-align: left; padding: 10px 12px; background: var(--grey-100); font-size: 10px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--grey-600); border-bottom: 1px solid var(--grey-200); }
+  td { padding: 12px; border-bottom: 1px solid var(--grey-150); color: var(--ink-soft); vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  .tag {
+    display: inline-block; padding: 2px 8px; border-radius: var(--radius-pill);
+    font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+  }
+  .tag-req  { background: var(--teal-50); color: var(--teal-700); }
+  .tag-opt  { background: var(--grey-150); color: var(--grey-700); }
+  .tag-done { background: #E9F4EF; color: var(--success-600); }
+
+  /* ---- Code blocks ---- */
+  pre {
+    background: var(--grey-900); color: #e2e8ea; border-radius: var(--radius-md);
+    padding: 20px 24px; font-family: var(--font-mono); font-size: 12px;
+    line-height: 1.65; overflow-x: auto; margin: 0;
+  }
+  code { font-family: var(--font-mono); font-size: 12px; background: var(--grey-150); padding: 2px 6px; border-radius: 3px; color: var(--teal-700); }
+
+  /* ---- Motion ---- */
+  .motion-row { display: flex; align-items: center; gap: 20px; padding: 12px 0; border-bottom: 1px solid var(--grey-150); }
+  .motion-bar {
+    width: 48px; height: 8px; border-radius: 4px; background: var(--teal-300);
+  }
+  .motion-meta { flex: 1; font-family: var(--font-mono); font-size: 11px; color: var(--grey-700); }
+  .motion-val  { font-size: 12px; color: var(--ink); }
+
+  @media print {
+    .sidebar { display: none; }
+    .layout { grid-template-columns: 1fr; }
+    .main { padding: 40px; }
+    .section { page-break-inside: avoid; }
+  }
+  @media (max-width: 860px) {
+    .sidebar { display: none; }
+    .layout { grid-template-columns: 1fr; }
+    .main { padding: 32px 24px; }
+    .cover { padding: 48px 24px; grid-template-columns: 1fr; }
+    .shadow-grid { grid-template-columns: 1fr 1fr; }
+    .pages-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Cover -->
+<div class="cover">
+  <div>
+    <p class="cover-sub">Developer Handoff</p>
+    <h1>The Esquire<br>Design System</h1>
+    <p style="color:rgba(255,255,255,0.6);margin:0;font-size:14px;">Phuket real-estate management &amp; household services</p>
+  </div>
+  <div class="cover-meta">
+    <strong>v1.0.0</strong>
+    June 2026<br>
+    WordPress theme + ACF Pro<br>
+    bilingual EN / TH
+  </div>
+</div>
+
+<div class="layout">
+
+  <!-- Sidebar nav -->
+  <aside class="sidebar">
+    <div class="sidebar-section">
+      <div class="sidebar-label">Brand</div>
+      <a href="#colors">Colors</a>
+      <a href="#typography">Typography</a>
+      <a href="#logos">Logos</a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Tokens</div>
+      <a href="#spacing">Spacing &amp; radii</a>
+      <a href="#shadows">Shadows</a>
+      <a href="#motion">Motion</a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Components</div>
+      <a href="#buttons">Buttons</a>
+      <a href="#forms">Forms</a>
+      <a href="#cards">Cards</a>
+      <a href="#nav">Navigation</a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Site</div>
+      <a href="#pages">Page inventory</a>
+      <a href="#plugins">Plugins</a>
+      <a href="#checklist">Setup checklist</a>
+      <a href="#content">Content to replace</a>
+    </div>
+  </aside>
+
+  <!-- Main -->
+  <div class="main">
+
+    <!-- ============================================================
+         COLORS
+         ============================================================ -->
+    <section class="section" id="colors">
+      <h2 class="section-title">Colors</h2>
+      <p class="section-intro">Brand anchored on teal <code>#034A5D</code> with neutral greys and Alice Blue as soft tint surfaces. All semantic aliases reference these primitives.</p>
+
+      <h3>Brand Teal</h3>
+      <div class="color-grid">
+        <div class="swatch"><div class="swatch-chip" style="background:#034A5D"></div><div class="swatch-info"><div class="swatch-name">Teal 700 ◆</div><div class="swatch-hex">#034A5D</div></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#022B36"></div><div class="swatch-info"><div class="swatch-name">Teal 900</div><div class="swatch-hex">#022B36</div></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#033A49"></div><div class="swatch-info"><div class="swatch-name">Teal 800</div><div class="swatch-hex">#033A49</div></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#0B5C71"></div><div class="swatch-info"><div class="swatch-name">Teal 600</div><div class="swatch-hex">#0B5C71</div></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#4593A4"></div><div class="swatch-info"><div class="swatch-name">Teal 400</div><div class="swatch-hex">#4593A4</div></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#7FB4C0"></div><div class="swatch-info"><div class="swatch-name">Teal 300</div><div class="swatch-hex">#7FB4C0</div></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#B6D5DC"></div><div class="swatch-info"><div class="swatch-name">Teal 200</div><div class="swatch-hex">#B6D5DC</div></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#DCEAEE"></div><div class="swatch-info"><div class="swatch-name">Teal 100</div><div class="swatch-hex">#DCEAEE</div></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#EEF6F8"></div><div class="swatch-info"><div class="swatch-name">Teal 50</div><div class="swatch-hex">#EEF6F8</div></div></div>
+      </div>
+
+      <h3>Neutral Greys</h3>
+      <div class="color-grid">
+        <div class="swatch"><div class="swatch-chip" style="background:#0A1F26"></div><div class="swatch-info"><div class="swatch-name">Ink ◆</div><div class="swatch-hex">#0A1F26</div></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#2B2F31"></div><div class="swatch-info"><div class="swatch-name">Grey 900</div><div class="swatch-hex">#2B2F31</div></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#656B6E"></div><div class="swatch-info"><div class="swatch-name">Grey 600</div><div class="swatch-hex">#656B6E</div></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#808080"></div><div class="swatch-info"><div class="swatch-name">Grey 500 ◆</div><div class="swatch-hex">#808080</div></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#C3C8CA"></div><div class="swatch-info"><div class="swatch-name">Grey 300</div><div class="swatch-hex">#C3C8CA</div></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#E2E6E7"></div><div class="swatch-info"><div class="swatch-name">Grey 200</div><div class="swatch-hex">#E2E6E7</div></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#F0F8FF;border:1px solid #E2E6E7"></div><div class="swatch-info"><div class="swatch-name">Alice Blue ◆</div><div class="swatch-hex">#F0F8FF</div></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#FFFFFF;border:1px solid #E2E6E7"></div><div class="swatch-info"><div class="swatch-name">White</div><div class="swatch-hex">#FFFFFF</div></div></div>
+      </div>
+
+      <h3>Semantic Aliases</h3>
+      <table>
+        <thead><tr><th>Token</th><th>Value</th><th>Used for</th></tr></thead>
+        <tbody>
+          <tr><td><code>--color-primary</code></td><td>#034A5D</td><td>Buttons, links, accents, headings</td></tr>
+          <tr><td><code>--text-strong</code></td><td>#0A1F26 (Ink)</td><td>Headlines, key text</td></tr>
+          <tr><td><code>--text-body</code></td><td>#1C2E34</td><td>Body copy</td></tr>
+          <tr><td><code>--text-muted</code></td><td>#656B6E</td><td>Captions, labels, hints</td></tr>
+          <tr><td><code>--surface-page</code></td><td>#FFFFFF</td><td>Page background</td></tr>
+          <tr><td><code>--surface-tint</code></td><td>#F0F8FF</td><td>Section tint bands</td></tr>
+          <tr><td><code>--surface-inverse</code></td><td>#022B36 (Teal 900)</td><td>Dark sections (testimonials, footer)</td></tr>
+          <tr><td><code>--border-subtle</code></td><td>#E2E6E7</td><td>Cards, dividers, inputs</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ============================================================
+         TYPOGRAPHY
+         ============================================================ -->
+    <section class="section" id="typography">
+      <h2 class="section-title">Typography</h2>
+      <p class="section-intro">Editorial serif for display + headings; geometric sans for UI, labels and body. Thai script uses IBM Plex Sans Thai / Noto Serif Thai as direct companions.</p>
+
+      <h3>Font Families</h3>
+      <table style="margin-bottom:24px;">
+        <thead><tr><th>Role</th><th>Family</th><th>Weights</th><th>Source</th></tr></thead>
+        <tbody>
+          <tr><td>Serif</td><td>Baskervville</td><td>400, 400i, 700</td><td>Self-hosted TTF</td></tr>
+          <tr><td>Sans</td><td>Jost</td><td>300–700</td><td>Google Fonts</td></tr>
+          <tr><td>Thai sans</td><td>IBM Plex Sans Thai</td><td>300–700</td><td>Google Fonts</td></tr>
+          <tr><td>Thai serif</td><td>Noto Serif Thai</td><td>400–700</td><td>Google Fonts</td></tr>
+        </tbody>
+      </table>
+
+      <h3>Type Scale</h3>
+      <div class="type-row" style="border-top:1px solid var(--grey-150);">
+        <div class="type-meta"><span class="type-label">Display</span>clamp(3rem → 6rem)<br>serif, weight 400</div>
+        <div style="font-family:'Baskervville',Georgia,serif;font-size:clamp(2rem,4vw,3.5rem);font-weight:400;color:#0A1F26;line-height:1.02;">Your home, <em>quietly</em></div>
+      </div>
+      <div class="type-row">
+        <div class="type-meta"><span class="type-label">H1</span>clamp(2.4rem → 4rem)<br>serif, weight 400</div>
+        <div style="font-family:'Baskervville',Georgia,serif;font-size:clamp(1.8rem,3vw,2.8rem);font-weight:400;color:#0A1F26;">What we look after</div>
+      </div>
+      <div class="type-row">
+        <div class="type-meta"><span class="type-label">H2</span>clamp(1.9rem → 2.85rem)<br>serif, weight 400</div>
+        <div style="font-family:'Baskervville',Georgia,serif;font-size:clamp(1.5rem,2.5vw,2.2rem);font-weight:400;color:#0A1F26;">Our story</div>
+      </div>
+      <div class="type-row">
+        <div class="type-meta"><span class="type-label">Lead body</span>clamp(1.125rem → 1.3rem)<br>Jost, weight 300</div>
+        <div style="font-family:'Jost',sans-serif;font-size:clamp(1rem,1.5vw,1.2rem);font-weight:300;color:#1C2E34;">Cleaning, technicians and living assistance for Phuket homes.</div>
+      </div>
+      <div class="type-row">
+        <div class="type-meta"><span class="type-label">Body</span>1rem (16px)<br>Jost, weight 400</div>
+        <div style="font-family:'Jost',sans-serif;font-size:1rem;color:#1C2E34;">A thorough clean of living spaces, kitchen and bathrooms by a vetted team.</div>
+      </div>
+      <div class="type-row">
+        <div class="type-meta"><span class="type-label">Eyebrow</span>0.78rem<br>Jost 500, +0.18em tracking<br>UPPERCASE</div>
+        <div style="font-family:'Jost',sans-serif;font-size:0.78rem;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:#034A5D;">Services · บริการ</div>
+      </div>
+      <div class="type-row">
+        <div class="type-meta"><span class="type-label">Label / UI</span>0.75rem (12px)<br>Jost 500, +0.08em</div>
+        <div style="font-family:'Jost',sans-serif;font-size:0.75rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#656B6E;">Book a service</div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         LOGOS
+         ============================================================ -->
+    <section class="section" id="logos">
+      <h2 class="section-title">Logos</h2>
+      <p class="section-intro">Three variants — use on the appropriate surface. Never alter colours or proportions.</p>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;">
+        <div style="background:#034A5D;border-radius:var(--radius-md);padding:32px;display:flex;align-items:center;justify-content:center;">
+          <div style="font-family:'Baskervville',Georgia,serif;color:white;font-size:20px;letter-spacing:0.1em;">THE ESQUIRE</div>
+        </div>
+        <div style="background:white;border:1px solid #E2E6E7;border-radius:var(--radius-md);padding:32px;display:flex;align-items:center;justify-content:center;">
+          <div style="font-family:'Baskervville',Georgia,serif;color:#034A5D;font-size:20px;letter-spacing:0.1em;">THE ESQUIRE</div>
+        </div>
+        <div style="background:#0A1F26;border-radius:var(--radius-md);padding:32px;display:flex;align-items:center;justify-content:center;">
+          <div style="font-family:'Baskervville',Georgia,serif;color:white;font-size:20px;letter-spacing:0.1em;">THE ESQUIRE</div>
+        </div>
+      </div>
+      <p style="font-size:12px;color:var(--grey-600);margin-top:12px;">Files: <code>assets/logo/esquire-logo-teal.png</code> · <code>esquire-logo-white.png</code> · <code>esquire-logo-ink.png</code></p>
+    </section>
+
+    <!-- ============================================================
+         SPACING
+         ============================================================ -->
+    <section class="section" id="spacing">
+      <h2 class="section-title">Spacing &amp; Radii</h2>
+      <p class="section-intro">8px base grid. Named steps used as CSS custom properties throughout.</p>
+
+      <h3>Spacing Scale</h3>
+      <div style="display:flex;flex-direction:column;gap:0;">
+        <div class="space-row" style="border-top:1px solid var(--grey-150);">
+          <span class="space-meta">--space-2</span><span class="space-meta">8px</span>
+          <div class="space-bar" style="width:8px;"></div>
+        </div>
+        <div class="space-row"><span class="space-meta">--space-3</span><span class="space-meta">12px</span><div class="space-bar" style="width:12px;"></div></div>
+        <div class="space-row"><span class="space-meta">--space-4</span><span class="space-meta">16px</span><div class="space-bar" style="width:16px;"></div></div>
+        <div class="space-row"><span class="space-meta">--space-5</span><span class="space-meta">24px</span><div class="space-bar" style="width:24px;"></div></div>
+        <div class="space-row"><span class="space-meta">--space-6</span><span class="space-meta">32px</span><div class="space-bar" style="width:32px;"></div></div>
+        <div class="space-row"><span class="space-meta">--space-7</span><span class="space-meta">48px</span><div class="space-bar" style="width:48px;"></div></div>
+        <div class="space-row"><span class="space-meta">--space-8</span><span class="space-meta">64px</span><div class="space-bar" style="width:64px;"></div></div>
+        <div class="space-row"><span class="space-meta">--section-y</span><span class="space-meta">64–128px fluid</span><div class="space-bar" style="width:96px;background:var(--teal-400);"></div></div>
+        <div class="space-row"><span class="space-meta">--gutter</span><span class="space-meta">20–48px fluid</span><div class="space-bar" style="width:36px;background:var(--teal-400);"></div></div>
+      </div>
+
+      <h3>Border Radii</h3>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:8px;">
+        <div style="text-align:center;">
+          <div style="width:40px;height:40px;background:var(--teal-200);border-radius:2px;margin:0 auto 8px;"></div>
+          <div style="font-size:11px;font-family:var(--font-mono);color:var(--grey-600);">xs · 2px</div>
+        </div>
+        <div style="text-align:center;">
+          <div style="width:40px;height:40px;background:var(--teal-200);border-radius:4px;margin:0 auto 8px;"></div>
+          <div style="font-size:11px;font-family:var(--font-mono);color:var(--grey-600);">sm · 4px</div>
+        </div>
+        <div style="text-align:center;">
+          <div style="width:40px;height:40px;background:var(--teal-200);border-radius:8px;margin:0 auto 8px;"></div>
+          <div style="font-size:11px;font-family:var(--font-mono);color:var(--grey-600);">md · 8px</div>
+        </div>
+        <div style="text-align:center;">
+          <div style="width:40px;height:40px;background:var(--teal-200);border-radius:14px;margin:0 auto 8px;"></div>
+          <div style="font-size:11px;font-family:var(--font-mono);color:var(--grey-600);">lg · 14px</div>
+        </div>
+        <div style="text-align:center;">
+          <div style="width:40px;height:40px;background:var(--teal-200);border-radius:22px;margin:0 auto 8px;"></div>
+          <div style="font-size:11px;font-family:var(--font-mono);color:var(--grey-600);">xl · 22px</div>
+        </div>
+        <div style="text-align:center;">
+          <div style="width:56px;height:40px;background:var(--teal-200);border-radius:999px;margin:0 auto 8px;"></div>
+          <div style="font-size:11px;font-family:var(--font-mono);color:var(--grey-600);">pill</div>
+        </div>
+      </div>
+
+      <h3>Container Widths</h3>
+      <table>
+        <thead><tr><th>Token</th><th>Width</th><th>Used for</th></tr></thead>
+        <tbody>
+          <tr><td><code>--container-xl</code></td><td>1320px</td><td>Hero, main sections, nav</td></tr>
+          <tr><td><code>--container-lg</code></td><td>1140px</td><td>Split layouts, Projects</td></tr>
+          <tr><td><code>--container-md</code></td><td>860px</td><td>About, blog posts</td></tr>
+          <tr><td><code>--container-sm</code></td><td>640px</td><td>Modal, forms, CTA bands</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ============================================================
+         SHADOWS
+         ============================================================ -->
+    <section class="section" id="shadows">
+      <h2 class="section-title">Shadows</h2>
+      <p class="section-intro">Cool teal-tinted shadows — never warm grey. Low spread, luxury restraint.</p>
+      <div class="shadow-grid">
+        <div style="background:var(--grey-100);border-radius:var(--radius-md);padding:20px;text-align:center;">
+          <div class="shadow-card" style="box-shadow:0 1px 2px rgba(10,31,38,0.06);"><div style="height:8px;"></div></div>
+          <div class="shadow-name">shadow-xs</div>
+          <div class="shadow-val">0 1px 2px rgba(10,31,38,0.06)</div>
+        </div>
+        <div style="background:var(--grey-100);border-radius:var(--radius-md);padding:20px;text-align:center;">
+          <div class="shadow-card" style="box-shadow:0 2px 8px rgba(10,31,38,0.07);"><div style="height:8px;"></div></div>
+          <div class="shadow-name">shadow-sm</div>
+          <div class="shadow-val">0 2px 8px rgba(10,31,38,0.07)</div>
+        </div>
+        <div style="background:var(--grey-100);border-radius:var(--radius-md);padding:20px;text-align:center;">
+          <div class="shadow-card" style="box-shadow:0 1px 2px rgba(10,31,38,0.05),0 12px 30px -16px rgba(10,31,38,0.16);"><div style="height:8px;"></div></div>
+          <div class="shadow-name">shadow-card</div>
+          <div class="shadow-val">Card default + hover variants</div>
+        </div>
+        <div style="background:var(--grey-100);border-radius:var(--radius-md);padding:20px;text-align:center;">
+          <div class="shadow-card" style="box-shadow:0 10px 28px -10px rgba(10,31,38,0.18);"><div style="height:8px;"></div></div>
+          <div class="shadow-name">shadow-md</div>
+          <div class="shadow-val">0 10px 28px -10px rgba(10,31,38,0.18)</div>
+        </div>
+        <div style="background:var(--grey-100);border-radius:var(--radius-md);padding:20px;text-align:center;">
+          <div class="shadow-card" style="box-shadow:0 24px 56px -20px rgba(10,31,38,0.24);"><div style="height:8px;"></div></div>
+          <div class="shadow-name">shadow-lg</div>
+          <div class="shadow-val">Image panels, split layouts</div>
+        </div>
+        <div style="background:var(--grey-100);border-radius:var(--radius-md);padding:20px;text-align:center;">
+          <div class="shadow-card" style="box-shadow:0 40px 90px -28px rgba(3,74,93,0.30);"><div style="height:8px;"></div></div>
+          <div class="shadow-name">shadow-xl</div>
+          <div class="shadow-val">Modals, overlays</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MOTION
+         ============================================================ -->
+    <section class="section" id="motion">
+      <h2 class="section-title">Motion</h2>
+      <p class="section-intro">Luxury moves slowly — no bounces. Calm, confident easings only.</p>
+      <h3>Durations</h3>
+      <div class="motion-row" style="border-top:1px solid var(--grey-150);">
+        <div class="motion-bar" style="width:24px;"></div>
+        <div class="motion-meta"><code>--dur-fast</code></div>
+        <div class="motion-val">140ms — hover states, icon swaps</div>
+      </div>
+      <div class="motion-row">
+        <div class="motion-bar" style="width:40px;"></div>
+        <div class="motion-meta"><code>--dur-base</code></div>
+        <div class="motion-val">240ms — nav transitions, card lifts</div>
+      </div>
+      <div class="motion-row">
+        <div class="motion-bar" style="width:64px;"></div>
+        <div class="motion-meta"><code>--dur-slow</code></div>
+        <div class="motion-val">420ms — image zooms, page entries</div>
+      </div>
+      <h3>Easings</h3>
+      <table>
+        <thead><tr><th>Token</th><th>Curve</th><th>Use</th></tr></thead>
+        <tbody>
+          <tr><td><code>--ease-standard</code></td><td>cubic-bezier(0.22, 0.61, 0.36, 1)</td><td>Most transitions</td></tr>
+          <tr><td><code>--ease-emphasis</code></td><td>cubic-bezier(0.16, 1, 0.3, 1)</td><td>Enter animations</td></tr>
+          <tr><td><code>--ease-in-out</code></td><td>cubic-bezier(0.65, 0, 0.35, 1)</td><td>Overlays, modals</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ============================================================
+         BUTTONS
+         ============================================================ -->
+    <section class="section" id="buttons">
+      <h2 class="section-title">Buttons</h2>
+
+      <div class="component-row">
+        <div class="component-label">Variants</div>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+          <button class="demo-btn" style="background:#034A5D;color:#fff;border-color:#034A5D;">Primary</button>
+          <button class="demo-btn" style="background:transparent;color:#034A5D;border-color:#034A5D;">Secondary</button>
+          <button class="demo-btn" style="background:transparent;color:#1C2E34;border-color:#C3C8CA;">Ghost</button>
+          <button class="demo-btn" style="background:transparent;color:#034A5D;border:none;padding-left:0;">Link →</button>
+        </div>
+      </div>
+      <div class="component-row">
+        <div class="component-label">Sizes</div>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+          <button class="demo-btn" style="background:#034A5D;color:#fff;border-color:#034A5D;padding:8px 16px;font-size:10px;">Small</button>
+          <button class="demo-btn" style="background:#034A5D;color:#fff;border-color:#034A5D;">Default</button>
+          <button class="demo-btn" style="background:#034A5D;color:#fff;border-color:#034A5D;padding:16px 32px;font-size:12px;">Large</button>
+        </div>
+      </div>
+      <h3>CSS Class Reference</h3>
+      <table>
+        <thead><tr><th>Class</th><th>Role</th></tr></thead>
+        <tbody>
+          <tr><td><code>.esq-btn</code></td><td>Base (required)</td></tr>
+          <tr><td><code>.esq-btn-primary</code></td><td>Teal fill — primary CTA</td></tr>
+          <tr><td><code>.esq-btn-secondary</code></td><td>Teal outline</td></tr>
+          <tr><td><code>.esq-btn-ghost</code></td><td>Grey outline — tertiary</td></tr>
+          <tr><td><code>.esq-btn-lg</code></td><td>Large size modifier</td></tr>
+          <tr><td><code>.esq-btn-sm</code></td><td>Small size modifier</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ============================================================
+         FORMS
+         ============================================================ -->
+    <section class="section" id="forms">
+      <h2 class="section-title">Forms</h2>
+      <div class="component-row">
+        <div class="component-label">Input states</div>
+        <div style="display:flex;flex-wrap:wrap;gap:16px;">
+          <div>
+            <div style="font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#656B6E;margin-bottom:6px;">Default</div>
+            <input class="demo-input" placeholder="Your name" type="text">
+          </div>
+          <div>
+            <div style="font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#034A5D;margin-bottom:6px;">Focus</div>
+            <input class="demo-input" placeholder="Your name" type="text" style="border-color:#034A5D;box-shadow:0 0 0 3px rgba(3,74,93,0.35);">
+          </div>
+        </div>
+      </div>
+      <p style="font-size:13px;color:var(--grey-600);margin-top:8px;">Use CSS classes: <code>.esq-input</code>, <code>.esq-select</code>, <code>.esq-textarea</code>, <code>.esq-label</code>, <code>.esq-form-group</code>. Contact Form 7 outputs wrap with these classes via <code>functions.php</code>.</p>
+    </section>
+
+    <!-- ============================================================
+         CARDS
+         ============================================================ -->
+    <section class="section" id="cards">
+      <h2 class="section-title">Cards</h2>
+      <div style="max-width:280px;">
+        <div style="background:white;border:1px solid #E2E6E7;border-radius:14px;overflow:hidden;box-shadow:0 1px 2px rgba(10,31,38,0.05),0 12px 30px -16px rgba(10,31,38,0.16);">
+          <div style="background:linear-gradient(135deg,#DCEAEE,#7FB4C0);height:140px;display:flex;align-items:center;justify-content:center;color:#034A5D;font-size:12px;letter-spacing:0.1em;">Service image (3:2)</div>
+          <div style="padding:20px;">
+            <div style="font-family:'Baskervville',Georgia,serif;font-size:18px;color:#0A1F26;margin-bottom:4px;">Standard Cleaning</div>
+            <div style="font-size:11px;color:#656B6E;margin-bottom:8px;">2 hrs · Cleaning</div>
+            <div style="font-size:13px;color:#1C2E34;margin-bottom:16px;">The weekly reset your home deserves.</div>
+            <div style="display:flex;justify-content:space-between;align-items:center;padding-top:14px;border-top:1px solid #E2E6E7;">
+              <span style="font-family:'Baskervville',Georgia,serif;font-size:17px;color:#034A5D;">฿800</span>
+              <span style="font-size:10px;letter-spacing:0.08em;text-transform:uppercase;color:#034A5D;">View →</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p style="font-size:13px;color:var(--grey-600);margin-top:16px;">Template part: <code>template-parts/service-card.php</code>. Call with <code>get_template_part('template-parts/service', 'card')</code> inside a WP_Query loop.</p>
+    </section>
+
+    <!-- ============================================================
+         NAVIGATION
+         ============================================================ -->
+    <section class="section" id="nav">
+      <h2 class="section-title">Navigation</h2>
+      <table>
+        <thead><tr><th>State</th><th>Behaviour</th></tr></thead>
+        <tbody>
+          <tr><td>Default (top of page)</td><td>Transparent background, invisible border</td></tr>
+          <tr><td>Scrolled (&gt;12px)</td><td>White 88% opacity + <code>backdrop-filter: saturate(140%) blur(14px)</code> + hairline border</td></tr>
+          <tr><td>Active menu item</td><td><code>.current-menu-item</code> → teal color + 1px bottom border</td></tr>
+          <tr><td>Mobile (&lt;880px)</td><td>Hamburger icon; desktop nav hidden; mobile drawer slides in</td></tr>
+        </tbody>
+      </table>
+      <p style="font-size:13px;color:var(--grey-600);margin-top:12px;">Height: <strong>78px</strong>. Sticky (<code>position: sticky; top: 0; z-index: 50</code>). JS class toggle: <code>is-scrolled</code> on <code>.esq-header</code>.</p>
+    </section>
+
+    <!-- ============================================================
+         PAGES
+         ============================================================ -->
+    <section class="section" id="pages">
+      <h2 class="section-title">Page Inventory</h2>
+      <div class="pages-grid">
+        <div class="page-card">
+          <h4>Home</h4>
+          <p>Hero · About split · Featured services · How it works · Testimonials · CTA band</p>
+          <div class="template">front-page.php</div>
+        </div>
+        <div class="page-card">
+          <h4>Services</h4>
+          <p>Filterable grid of all esq_service CPT entries by esq_service_cat taxonomy</p>
+          <div class="template">archive-esq_service.php</div>
+        </div>
+        <div class="page-card">
+          <h4>Service Detail</h4>
+          <p>Hero image · Editorial body · What's included · Sticky booking aside</p>
+          <div class="template">single-esq_service.php</div>
+        </div>
+        <div class="page-card">
+          <h4>Projects</h4>
+          <p>Master plan image · 5-phase listing from esq_project CPT</p>
+          <div class="template">page-projects.php</div>
+        </div>
+        <div class="page-card">
+          <h4>About</h4>
+          <p>Editorial intro · Pull quote · Stats grid · CTA</p>
+          <div class="template">page-about.php</div>
+        </div>
+        <div class="page-card">
+          <h4>Journal</h4>
+          <p>Blog post grid (standard WP posts) · Pagination</p>
+          <div class="template">archive.php / single.php</div>
+        </div>
+        <div class="page-card">
+          <h4>Contact</h4>
+          <p>Address · Phone · Email · LINE · Map embed · CF7 contact form</p>
+          <div class="template">page-contact.php</div>
+        </div>
+        <div class="page-card">
+          <h4>Booking Modal</h4>
+          <p>4-step overlay triggered by any [data-open-booking] button. Rendered once in header.php via template part.</p>
+          <div class="template">template-parts/modal-booking.php</div>
+        </div>
+      </div>
+
+      <h3>Breakpoints</h3>
+      <table>
+        <thead><tr><th>Breakpoint</th><th>Behaviour change</th></tr></thead>
+        <tbody>
+          <tr><td>&lt;1100px</td><td>3-col grids → 2-col</td></tr>
+          <tr><td>&lt;880px</td><td>Desktop nav → hamburger; splits → stacked; 4-col → 2-col</td></tr>
+          <tr><td>&lt;560px</td><td>2-col footer → 1-col; step labels hidden in booking stepper</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ============================================================
+         PLUGINS
+         ============================================================ -->
+    <section class="section" id="plugins">
+      <h2 class="section-title">Plugin Requirements</h2>
+      <table>
+        <thead><tr><th>Plugin</th><th>Version</th><th>Status</th><th>Purpose</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>ACF Pro</strong></td><td>6.x</td>
+            <td><span class="tag tag-req">Required</span></td>
+            <td>All custom fields (services, projects, testimonials, home, site settings)</td>
+          </tr>
+          <tr>
+            <td><strong>Contact Form 7</strong></td><td>5.x</td>
+            <td><span class="tag tag-req">Required</span></td>
+            <td>Booking modal form + Contact page form</td>
+          </tr>
+          <tr>
+            <td>WooCommerce Bookings</td><td>2.x</td>
+            <td><span class="tag tag-opt">Optional</span></td>
+            <td>Real multi-step booking with slots, deposits, email confirmations</td>
+          </tr>
+          <tr>
+            <td>Polylang / WPML</td><td>—</td>
+            <td><span class="tag tag-opt">Optional</span></td>
+            <td>Full TH/EN bilingual site (EN content already written; Thai needs translation)</td>
+          </tr>
+          <tr>
+            <td>Yoast SEO</td><td>—</td>
+            <td><span class="tag tag-opt">Optional</span></td>
+            <td>Meta tags, OG images, sitemap</td>
+          </tr>
+          <tr>
+            <td>WP Rocket / LiteSpeed</td><td>—</td>
+            <td><span class="tag tag-opt">Optional</span></td>
+            <td>Caching + performance (Phuket audience may have variable connectivity)</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ============================================================
+         SETUP CHECKLIST
+         ============================================================ -->
+    <section class="section" id="checklist">
+      <h2 class="section-title">Developer Setup Checklist</h2>
+      <ul class="checklist">
+        <li><div><strong>Install theme</strong><span>Copy <code>the-esquire/</code> to <code>/wp-content/themes/</code> and activate</span></div></li>
+        <li><div><strong>Copy logo assets</strong><span>Copy <code>assets/logo/*.png</code> from the design system into <code>the-esquire/assets/images/</code></span></div></li>
+        <li><div><strong>Copy font files</strong><span>Copy <code>fonts/Baskervville-*.ttf</code> into <code>the-esquire/assets/fonts/</code> and update <code>@font-face</code> src in <code>theme.css</code></span></div></li>
+        <li><div><strong>Flush rewrite rules</strong><span>Settings → Permalinks → Save Changes (registers CPT URLs)</span></div></li>
+        <li><div><strong>Install ACF Pro</strong><span>Activate; ACF field groups register programmatically via <code>functions.php</code></span></div></li>
+        <li><div><strong>Install Contact Form 7</strong><span>Create Booking form + Contact form; note their numeric IDs</span></div></li>
+        <li><div><strong>Enter form IDs</strong><span>Site Settings (ACF options page) → Booking Form ID + Contact Form ID</span></div></li>
+        <li><div><strong>Enter contact details</strong><span>Site Settings → Address, Email, Phone, LINE ID, Map Embed URL</span></div></li>
+        <li><div><strong>Set front page</strong><span>Settings → Reading → "A static page" → Front page: Home</span></div></li>
+        <li><div><strong>Create pages</strong><span>Home, Services (use CPT archive instead if preferred), Projects, About, Journal, Contact</span></div></li>
+        <li><div><strong>Register nav menus</strong><span>Appearance → Menus: assign Primary, Footer Services, Footer Company</span></div></li>
+        <li><div><strong>Upload custom logo</strong><span>Appearance → Customize → Site Identity (overrides <code>esq_logo()</code> helper)</span></div></li>
+        <li><div><strong>Add Services</strong><span>Services → Add New · set featured image, price, duration, tagline, includes repeater · assign category</span></div></li>
+        <li><div><strong>Add Projects (phases)</strong><span>Projects → Add New · set phase_number, phase_note · order via menu_order</span></div></li>
+        <li><div><strong>Add Testimonials</strong><span>Testimonials → Add New · set quote, role · set featured image as avatar</span></div></li>
+        <li><div><strong>Set Home page ACF fields</strong><span>Edit the Home page → set hero_image, hero_title, hero_subtitle, interior_img, testimonials repeater</span></div></li>
+        <li><div><strong>Add Journal posts</strong><span>Standard WP Posts · assign categories · set featured image</span></div></li>
+        <li><div><strong>Test booking modal</strong><span>Click any "Book a service" button → confirm form appears and submits</span></div></li>
+        <li><div><strong>Test contact form</strong><span>/contact/ → submit form → confirm email received</span></div></li>
+        <li><div><strong>Test responsive</strong><span>Check at 880px (hamburger nav) and 560px (stacked footer)</span></div></li>
+        <li><div><strong>Test bilingual copy</strong><span>Eyebrows show EN · TH — confirm Thai font renders correctly</span></div></li>
+      </ul>
+    </section>
+
+    <!-- ============================================================
+         CONTENT TO REPLACE
+         ============================================================ -->
+    <section class="section" id="content">
+      <h2 class="section-title">Content to Replace</h2>
+      <p class="section-intro">All content below is placeholder. Replace before UAT with production-approved copy.</p>
+      <table>
+        <thead><tr><th>Item</th><th>Current state</th><th>Where to update</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Service names &amp; Thai translations</strong></td><td>Representative copy</td><td>Services CPT · esq_name_th field</td></tr>
+          <tr><td><strong>Service prices</strong></td><td>Sample (฿800–฿1,500 etc.)</td><td>Services CPT · esq_price field</td></tr>
+          <tr><td><strong>Service descriptions</strong></td><td>Prototype copy</td><td>Services CPT · post content</td></tr>
+          <tr><td><strong>Service photos</strong></td><td>Unsplash placeholders</td><td>Services CPT · featured image</td></tr>
+          <tr><td><strong>Hero &amp; interior images</strong></td><td>Unsplash</td><td>Home page ACF fields</td></tr>
+          <tr><td><strong>Project/phase photos</strong></td><td>Unsplash</td><td>Projects CPT · featured image</td></tr>
+          <tr><td><strong>Testimonials</strong></td><td>Invented quotes</td><td>Testimonials CPT · esq_quote, esq_role</td></tr>
+          <tr><td><strong>Avatar photos</strong></td><td>Unsplash portraits</td><td>Testimonials CPT · featured image</td></tr>
+          <tr><td><strong>Phone number</strong></td><td>+66 76 000 000</td><td>Site Settings</td></tr>
+          <tr><td><strong>Email address</strong></td><td><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="28404d444447685c404d4d5b595d415a4d064b47065c40">[email&#160;protected]</a></td><td>Site Settings</td></tr>
+          <tr><td><strong>LINE ID</strong></td><td>@theesquire</td><td>Site Settings</td></tr>
+          <tr><td><strong>Address</strong></td><td>88 Lagoon Road, Choeng Thale</td><td>Site Settings</td></tr>
+          <tr><td><strong>Google Map embed</strong></td><td>Placeholder box</td><td>Site Settings → Map Embed URL</td></tr>
+          <tr><td><strong>About page body copy</strong></td><td>Prototype copy</td><td>Edit "About" page → post content</td></tr>
+          <tr><td><strong>Journal posts</strong></td><td>None (3 placeholder titles in prototype)</td><td>WP Posts → Add New</td></tr>
+          <tr><td><strong>Phase descriptions</strong></td><td>Generic notes</td><td>Projects CPT · esq_phase_note</td></tr>
+        </tbody>
+      </table>
+
+      <div style="margin-top:32px;padding:20px 24px;background:var(--teal-50);border-left:3px solid var(--teal-300);border-radius:0 var(--radius-md) var(--radius-md) 0;">
+        <strong style="color:var(--teal-800);">Design system source of truth</strong>
+        <p style="margin:8px 0 0;font-size:13px;color:var(--teal-700);">
+          All design tokens live in <code>tokens/*.css</code> in the Esquire Design System project.
+          The theme's <code>assets/css/theme.css</code> is a mirror — when the design system is updated,
+          re-copy the <code>:root {}</code> token block. Component CSS classes are prefixed <code>esq-</code>
+          throughout to avoid conflicts with WordPress core and plugin styles.
+        </p>
+      </div>
+    </section>
+
+  </div><!-- .main -->
+</div><!-- .layout -->
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+</html>

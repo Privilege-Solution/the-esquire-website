@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { SectionWrapper } from "@/components/sections/SectionWrapper";
 import { SectionHeading } from "@/components/core/SectionHeading";
 import { contact, hours } from "@/lib/data";
@@ -19,7 +20,9 @@ export default function ContactPage() {
 
       <SectionWrapper>
         <div className={styles.layout}>
-          <ContactForm />
+          <Suspense fallback={null}>
+            <ContactForm />
+          </Suspense>
 
           <div className={styles.info}>
             <div className={styles.infoBlock}>
