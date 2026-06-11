@@ -37,7 +37,7 @@ export default function AboutPage() {
           ))}
         </div>
 
-        <Divider ornament style={{ margin: "var(--space-8) 0" }} />
+        <Divider ornament className={styles.dividerSpacing} />
 
         <div className={styles.story}>
           <div>
